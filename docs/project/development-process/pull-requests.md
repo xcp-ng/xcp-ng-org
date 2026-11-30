@@ -1,8 +1,9 @@
 ---
 sidebar_position: 10.5
+description: How we open, review and merge pull requests.
 ---
 
-# Pull request guidelines {#pull-request-guidelines}
+# Pull request guidelines
 
 - [Introduction](#introduction)
 - [Why we work this way](#why-we-work-this-way)
