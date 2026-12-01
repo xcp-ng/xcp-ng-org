@@ -26,7 +26,7 @@ If your version is lower than `8.3`, it will not receive updates anymore. To kee
 
 ### Access to the repository
 
-Your dom0 system must either have access to the internet, or to a local mirror. In the second case, make sure to update the `baseurl` values in `/etc/yum.repos.d/xcp-ng.repo` to make them point at the local mirror, and keep the mirror regularly synced.
+Your dom0 system must have access either to the XCP-ng mirrors or to a private mirror on your network. To set up a private mirror, point your hosts at it and keep it up to date, see [Private mirror](../../project/mirrors#private-mirror).
 
 #### Proxy configuration
 
