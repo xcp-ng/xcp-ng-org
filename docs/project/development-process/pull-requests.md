@@ -664,16 +664,17 @@ individuals.
 
 When more than two people are involved in the review, we try to get an approval from each of
 them, or a statement that they are happy to leave the decision to the others and have no
-unaddressed blocking comment.
+unaddressed blocking comment. This includes reviewers who were requested but have not reviewed
+yet, such as a team listed in CODEOWNERS.
 
 An open nitpick is not a reason to hold a merge. An unresolved blocking comment is.
 
 A pull request should not stay blocked, however, because one reviewer commented once and never
-came back to approve. Try to reach out to them first. If they remain unresponsive, you can
-reach out to their team (via the team's GitHub handle) or, if applicable to your situation, ask
-a project lead to arbitrate and merge anyway. They will check whether any blocking comment is
-left, and if there is none and enough people have approved, they will merge without waiting for
-the unresponsive reviewer.
+came back to approve, or never reviewed at all. Try to reach out to them first. If they remain
+unresponsive, you can reach out to their team (via the team's GitHub handle) or, if applicable
+to your situation, ask a project lead to arbitrate and merge anyway. They will check whether any
+blocking comment is left, and if there is none and enough people have approved, they will merge
+without waiting for the unresponsive reviewer.
 
 If at any point anyone feels stuck with a pull request, whether as the author or as a
 reviewer waiting for the author to respond, the right reflex is to talk quickly (see
