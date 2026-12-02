@@ -44,17 +44,16 @@ If you don't want your mirror added to that list, see [Private mirror](#private-
 In order to guarantee the quality of the mirrors offered to our users, there are some prerequisites:
 * Offer HTTPS
   * You need a valid certificate and must renew it in time to avoid downtime.
-  * If you already provided a mirror but are unsure if we added it as an HTTP or HTTPS mirror, check https://mirrors.xcp-ng.org/README.txt?mirrorlist&https=1, which selects HTTPS mirrors and lists the others in an "Excluded Mirrors" section.
 * Offer read-only `rsync`. Two reasons:
   * Mirrorbits needs this to regularly check the state of the mirror and automatically disable outdated or broken mirrors.
   * This will allow nearby mirrors to sync from yours in the future, if needed.
-* Provide both IPv4 and IPv6 addresses
-* Sync from a quickly updated mirror (the first mirrors will sync from our primary mirror) at least once an hour, preferably four times an hour.
+* Provide both IPv4 and IPv6 addresses and working HTTPS and rsync on both.
+* Sync at least once an hour, preferably four times an hour. Sync from our primary mirror, which is always up to date, if we grant you access to it. Otherwise, sync from a mirror that itself meets this requirement.
 * Sync the whole mirror tree.
 * Provision enough disk space for future growth, and monitor available space to avoid sync failures.
 * Minimum bandwidth: 100 Mbit/s. Preferably 1 Gbit/s or more. At some point, we may refuse applications that offer only 100 Mbit/s in areas with already enough quicker mirrors available.
 * Available 24/7.
-* Monitor your mirror to detect and fix any failures. We don't require 99.99% uptime, but broken mirrors cause extra work that we gladly avoid if we can. We prefer no mirror rather than an unstable mirror.
+* Monitor your mirror to detect and fix any failures. We don't require 99.99% uptime, but broken mirrors cause extra work that we gladly avoid if we can. We would rather not list a mirror than list an unstable one.
 
 If one of those prerequisites is causing an issue to you as a mirror provider, tell us.
 
