@@ -2999,6 +2999,8 @@ Import a VDI. You can import a VDI from one of the following formats:
 
 With `xe`, the target VDI given by `uuid` must always already exist and be at least as large as the disk being imported.
 
+Certain incompatible QCOW2 images can sometimes result in errors during import, see [this note in the QCOW2 FAQ](../../storage/qcow2_faq#how-to-fix-import-issues) for suggested workarounds.
+
 ### `vdi-introduce`
 
 ```
