@@ -177,12 +177,6 @@ When using the Citrix XenServer VM Tools for Windows, the only way to get the ma
 Get it from the [XenServer download page](https://www.xenserver.com/downloads).
 The installer will install both the management agent and the device drivers.
 
-:::tip
-You will also find present and past releases of the tools in the [XenServer VM Tools for Windows release notes](https://docs.xenserver.com/us/en/xenserver/8/vms/windows/vm-tools.html#whats-new).
-
-For security reasons, we do not recommend using past releases. However, it may prove useful for old, unsupported Windows releases.
-:::
-
 ##### Automated installation via Windows Update: device drivers alone (XenServer VM Tools only)
 In Xen Orchestra, Go to the **Advanced** tab of the VM view to switch on the parameter called **Manage Citrix PV drivers via Windows Update**.\
 This will install the device drivers automatically at next reboot.
