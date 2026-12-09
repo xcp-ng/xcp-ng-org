@@ -201,3 +201,42 @@ The `qemu-img` command prints the file name: the new VDI's UUID is the `<VDI UUI
 We have not exposed the cluster size in any API call, which would allow you to create these VDIs more easily.
 
 And migrating the VDI on another SR will make it take the default cluster size (since it's recreating a new VDI on destination).
+
+### How to fix import issues
+
+XAPI imposes some limitations on the layout of QCOW2 images to allow importing large disks: it can't read the whole image into memory, so it expects the tables to be at the beginning of the stream, with the clusters following them.
+
+Some in-the-wild images don't follow this simple layout, or contain features currently not supported by XAPI (like compressed clusters or extended L2).
+
+These can result in errors during importing, with symptoms including dom0 running out of memory, or explicit errors like this (the errors are the same when importing through Xen Orchestra):
+
+<Terminal shell title="root@xcp-ng-host - Example of QCOW2 import errors">{`
+xe vdi-import uuid=<VDI_UUID> filename=<FILENAME>.qcow2 format=qcow2
+Error code: VDI_IO_ERROR
+Error parameters: qcow-stream-tool: internal error, uncaught exception:
+                  Failure("read_cluster_stream: can't read non-sequential clusters (last_read_cluster:6254, i: 5)")
+`}</Terminal>
+
+Unsupported features are indicated with an error like: `Failure("unknown incompatible_features set: 0x8")` (`0x10` for extended L2).
+
+These incompatible features can be confirmed with `qemu-img info`:
+
+<Terminal shell title="Confirm incompatible features in a QCOW2 image">{`
+qemu-img info l2.qcow2 | grep extended
+    extended l2: true
+`}</Terminal>
+
+Images with incompatible features can be re-converted into supported images with the following command:
+
+<Terminal shell title="Convert a QCOW2 image to remove incompatible features">{`
+qemu-img convert -f qcow2 -O qcow2 <FILENAME>.qcow2 <OUTPUT>.qcow2
+`}</Terminal>
+
+Images with mixed layouts can be converted into ones with the simple layout with the `qcow2-to-stdout.py` script.
+
+A modified version of the script is available on xcp-ng hosts under `/opt/xensource/libexec/qcow2-to-stdout.py`, but [the script provided by QEMU](https://github.com/qemu/qemu/blob/master/scripts/qcow2-to-stdout.py) can also be used locally.
+
+<Terminal shell title="Convert a QCOW2 image to a simple layout suitable for streaming">{`
+qemu-img convert -f qcow2 -O raw <FILENAME>.qcow <FILENAME>.raw
+qcow2-to-stdout.py <FILENAME>.raw > <OUTPUT>.qcow
+`}</Terminal>
