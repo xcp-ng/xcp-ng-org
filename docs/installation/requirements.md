@@ -123,10 +123,6 @@ Guest OS may limit the amount of usable vCPUs.
 VMs with more than 32 vCPUs may cause major system-wide performance degradation under very specific circumstances. Use with caution.
 :::
 
-:::note
-Windows guests are currently limited to a maximum of 64 vCPUs.
-:::
-
 ### GPU
 
 - **Virtual GPUs per VM**: Up to **8**.
