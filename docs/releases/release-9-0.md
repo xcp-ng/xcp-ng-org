@@ -200,8 +200,10 @@ We'd like to hear about as many machines as possible, including the ones where e
 
 The issue template asks for a small archive made by our hardware report script. Run it on the machine, as root if you can, since it then gets a few more details:
 
-    curl -fsSLO https://raw.githubusercontent.com/xcp-ng/xcp-hardware-compat/master/xcpng-hwreport.sh
-    sh xcpng-hwreport.sh
+```
+curl -fsSLO https://raw.githubusercontent.com/xcp-ng/xcp-hardware-compat/master/xcpng-hwreport.sh
+sh xcpng-hwreport.sh
+```
 
 It runs on XCP-ng and on any Linux distribution, so if XCP-ng doesn't install or doesn't boot on a machine, run the script from a live USB of any distribution on the same machine. It takes a few seconds and writes an archive (`.tar.gz`, or `.zip`) to the current directory. It collects a summary of the machine (model, firmware, boot mode, CPU, memory and, on XCP-ng, the Xen and kernel packages), the PCI devices and their drivers, the network and storage devices, the kernel log and, on XCP-ng, the Xen information, the Xen log and the list of packages. It leaves out or replaces serial numbers, UUIDs, asset tags, MAC and IP addresses, WWNs and the hostname, only reads, installs nothing and makes no network connection. Logs can still hold other details, so look at the files before you attach the archive.
 
