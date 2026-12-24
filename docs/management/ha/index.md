@@ -47,10 +47,10 @@ Enabling HA in XCP-ng requires thorough planning and validation of several prere
 
 - **Pool-Level HA only**: HA can only be configured at the pool level, not across different pools.
 - **Minimum of 3 hosts recommended**: While HA can function with just 2 XCP-ng servers in a pool, we recommend using **at least 3**. See [HA with two hosts](two-hosts.md) for the limits of a 2-host pool.
-- **Shared storage requirements**: You must have shared storage available, including at least one iSCSI, NFS, XOSTOR or Fibre Channel LUN with a minimum size of **4 GiB for the heartbeat Storage Repository (SR)**. The HA mechanism creates two volumes on this SR:
-    - A **4 MB heartbeat volume** for monitoring host status.
-    - A **256 MB metadata volume** to store pool master information for master failover situations.
-- **Dedicated heartbeat SR optional**: While it's not necessary to dedicate a separate SR for the heartbeat, you can choose to do so. Alternatively, you can use the same SR that hosts your VMs.
+- **Shared storage**: All hosts must be able to access the heartbeat storage repository (SR) over iSCSI, NFS, XOSTOR or Fibre Channel. You can use an SR that already holds VM disks.
+- **Heartbeat SR sizing**: We recommend **4 GiB** for a dedicated heartbeat SR. Check the free space on the selected SR before enabling HA. On XCP-ng 8.3, XAPI checks for **3,808 MiB of free space** when it needs to create the two HA volumes.
+    - **4 MiB** for the heartbeat statefile, which tracks host status.
+    - **3,804 MiB** for the metadata redo log, which lets another host take over as pool master.
 - **Unsupported storage for heartbeat**: Storage using SMB or iSCSI authenticated via CHAP **cannot be used as the heartbeat SR**.
 - **Static IP addresses**: Make sure that all hosts have static IP addresses to avoid disruptions from DHCP servers potentially reassigning IPs.
 - **Dedicated bonded interface recommended**: For optimal reliability, we recommend using a dedicated bonded interface for the HA management network.
