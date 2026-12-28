@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap index for the static pages of xcp-ng.org.
+  The blog (Ghost) and the forum (NodeBB) already publish their own sitemap
+  indexes, and the protocol doesn't allow an index to reference another index:
+  they are declared directly in robots.txt instead.
+-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://xcp-ng.org/sitemap-pages.xml</loc>
+    <lastmod>2026-12-28</lastmod>
+  </sitemap>
+</sitemapindex>

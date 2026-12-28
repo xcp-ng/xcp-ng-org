@@ -1,0 +1,2065 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 911.24 851.91"
+   version="1.1"
+   id="svg176"
+   sodipodi:docname="DEVOPS_TOOLS - Full logo - Spatial blue name- Full logo - White.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:export-filename="DEVOPS_TOOLS - Full logo - Spatial blue name- Full logo - White.png"
+   inkscape:export-xdpi="393.73001"
+   inkscape:export-ydpi="393.73001"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview176"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.69141103"
+     inkscape:cx="511.99646"
+     inkscape:cy="394.12157"
+     inkscape:window-width="1920"
+     inkscape:window-height="1051"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg176" />
+  <defs
+     id="defs41">
+    <style
+       id="style1">
+      .cls-1 {
+        fill: url(#Dégradé_sans_nom_12-49);
+      }
+
+      .cls-2 {
+        fill: url(#Dégradé_sans_nom_12-39);
+      }
+
+      .cls-3 {
+        fill: url(#Dégradé_sans_nom_12-36);
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18 {
+        fill-rule: evenodd;
+      }
+
+      .cls-4, .cls-7, .cls-9, .cls-16, .cls-17 {
+        fill: #8d1622;
+      }
+
+      .cls-4, .cls-9, .cls-11, .cls-19 {
+        opacity: .5;
+      }
+
+      .cls-20 {
+        fill: #edf1ca;
+      }
+
+      .cls-21 {
+        fill: url(#Dégradé_sans_nom_12-22);
+      }
+
+      .cls-22, .cls-6, .cls-13, .cls-23 {
+        fill: #bf1818;
+      }
+
+      .cls-24 {
+        fill: url(#Dégradé_sans_nom_12-14);
+      }
+
+      .cls-25 {
+        fill: url(#Dégradé_sans_nom_12-43);
+      }
+
+      .cls-26 {
+        fill: url(#Dégradé_sans_nom_12-46);
+      }
+
+      .cls-27 {
+        fill: url(#Dégradé_sans_nom_12-47);
+      }
+
+      .cls-28, .cls-15 {
+        fill: #eaea92;
+      }
+
+      .cls-29 {
+        fill: url(#Dégradé_sans_nom_12-52);
+      }
+
+      .cls-30 {
+        fill: url(#Dégradé_sans_nom_12-26);
+      }
+
+      .cls-31 {
+        fill: url(#Dégradé_sans_nom_12-20);
+      }
+
+      .cls-32 {
+        fill: url(#Dégradé_sans_nom_12-15);
+      }
+
+      .cls-33 {
+        fill: url(#Dégradé_sans_nom_12-28);
+      }
+
+      .cls-34 {
+        fill: #7e56fc;
+      }
+
+      .cls-5 {
+        fill: #ececd6;
+      }
+
+      .cls-5, .cls-6, .cls-12, .cls-17 {
+        mix-blend-mode: soft-light;
+      }
+
+      .cls-5, .cls-12, .cls-17 {
+        opacity: .32;
+      }
+
+      .cls-35 {
+        fill: url(#Dégradé_sans_nom_12-5);
+      }
+
+      .cls-36 {
+        stroke-width: 21px;
+      }
+
+      .cls-36, .cls-37, .cls-38 {
+        fill: none;
+      }
+
+      .cls-36, .cls-39, .cls-40, .cls-38 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-36, .cls-40 {
+        stroke: #1a1b38;
+      }
+
+      .cls-41, .cls-42, .cls-43, .cls-44 {
+        fill: #fff;
+      }
+
+      .cls-45 {
+        fill: url(#Dégradé_sans_nom_12-45);
+      }
+
+      .cls-46 {
+        fill: url(#Dégradé_sans_nom_17-3);
+      }
+
+      .cls-46, .cls-9, .cls-11, .cls-23, .cls-47, .cls-48 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-46, .cls-23, .cls-47, .cls-48 {
+        opacity: .61;
+      }
+
+      .cls-49 {
+        fill: url(#Dégradé_sans_nom_12-25);
+      }
+
+      .cls-50 {
+        fill: url(#Dégradé_sans_nom_12-32);
+      }
+
+      .cls-6 {
+        opacity: .48;
+      }
+
+      .cls-42 {
+        filter: url(#drop-shadow-3);
+      }
+
+      .cls-43 {
+        opacity: .14;
+      }
+
+      .cls-51 {
+        fill: url(#Dégradé_sans_nom_12-23);
+      }
+
+      .cls-52 {
+        fill: url(#Dégradé_sans_nom_12-38);
+      }
+
+      .cls-53 {
+        fill: url(#Dégradé_sans_nom_47);
+      }
+
+      .cls-53, .cls-15, .cls-44, .cls-54, .cls-55 {
+        mix-blend-mode: overlay;
+      }
+
+      .cls-56 {
+        fill: url(#Dégradé_sans_nom_12-11);
+      }
+
+      .cls-57 {
+        fill: url(#Dégradé_sans_nom_12-42);
+      }
+
+      .cls-8 {
+        fill: #a45754;
+      }
+
+      .cls-58 {
+        fill: url(#Dégradé_sans_nom_12-35);
+      }
+
+      .cls-59 {
+        fill: #5d57ba;
+      }
+
+      .cls-60 {
+        isolation: isolate;
+      }
+
+      .cls-61 {
+        fill: url(#Dégradé_sans_nom_12-27);
+      }
+
+      .cls-62 {
+        fill: url(#Dégradé_sans_nom_12-2);
+      }
+
+      .cls-63 {
+        fill: url(#Dégradé_sans_nom_12-53);
+      }
+
+      .cls-64 {
+        fill: url(#Dégradé_sans_nom_12-9);
+      }
+
+      .cls-39 {
+        fill: #b1a2fd;
+        stroke: #b1a2fd;
+        stroke-width: 25px;
+      }
+
+      .cls-65 {
+        fill: url(#Dégradé_sans_nom_12-12);
+      }
+
+      .cls-66 {
+        fill: url(#Dégradé_sans_nom_12-10);
+      }
+
+      .cls-67 {
+        fill: url(#Dégradé_sans_nom_12-34);
+      }
+
+      .cls-10 {
+        fill: url(#Dégradé_sans_nom_14);
+      }
+
+      .cls-10, .cls-18 {
+        mix-blend-mode: screen;
+      }
+
+      .cls-68 {
+        fill: url(#Dégradé_sans_nom_12-6);
+      }
+
+      .cls-69 {
+        fill: url(#Dégradé_sans_nom_12-8);
+      }
+
+      .cls-11 {
+        fill: #a693d6;
+      }
+
+      .cls-12 {
+        fill: #c99395;
+      }
+
+      .cls-14 {
+        fill: #ec4239;
+      }
+
+      .cls-70, .cls-40 {
+        fill: #282465;
+      }
+
+      .cls-71 {
+        fill: #c51116;
+      }
+
+      .cls-72 {
+        fill: url(#Dégradé_sans_nom_12-37);
+      }
+
+      .cls-73 {
+        fill: url(#Dégradé_sans_nom_12-40);
+      }
+
+      .cls-74 {
+        fill: url(#Dégradé_sans_nom_12-4);
+      }
+
+      .cls-75 {
+        fill: url(#Dégradé_sans_nom_12-3);
+      }
+
+      .cls-76 {
+        fill: url(#Dégradé_sans_nom_12-21);
+      }
+
+      .cls-77 {
+        fill: url(#Dégradé_sans_nom_12-24);
+      }
+
+      .cls-78 {
+        mix-blend-mode: hard-light;
+        opacity: .87;
+      }
+
+      .cls-79 {
+        fill: url(#Dégradé_sans_nom_12-31);
+      }
+
+      .cls-80 {
+        fill: url(#Dégradé_sans_nom_12);
+      }
+
+      .cls-81 {
+        fill: url(#Dégradé_sans_nom_12-17);
+      }
+
+      .cls-44 {
+        opacity: .13;
+      }
+
+      .cls-82 {
+        fill: url(#Dégradé_sans_nom_12-41);
+      }
+
+      .cls-83 {
+        fill: url(#Dégradé_sans_nom_12-48);
+      }
+
+      .cls-47 {
+        fill: url(#Dégradé_sans_nom_17-2);
+      }
+
+      .cls-84 {
+        fill: url(#Dégradé_sans_nom_12-29);
+      }
+
+      .cls-85 {
+        fill: url(#Dégradé_sans_nom_12-18);
+      }
+
+      .cls-86 {
+        fill: url(#Dégradé_sans_nom_12-51);
+      }
+
+      .cls-87 {
+        fill: #8478ff;
+      }
+
+      .cls-40 {
+        stroke-width: 6px;
+      }
+
+      .cls-88 {
+        fill: url(#Dégradé_sans_nom_12-13);
+      }
+
+      .cls-89 {
+        fill: url(#Dégradé_sans_nom_12-33);
+      }
+
+      .cls-90 {
+        fill: url(#Dégradé_sans_nom_12-19);
+      }
+
+      .cls-16 {
+        opacity: .37;
+      }
+
+      .cls-91 {
+        fill: url(#Dégradé_sans_nom_12-50);
+      }
+
+      .cls-54 {
+        fill: url(#Dégradé_sans_nom_15);
+        opacity: .44;
+      }
+
+      .cls-92 {
+        fill: url(#Dégradé_sans_nom_12-30);
+      }
+
+      .cls-48 {
+        fill: url(#Dégradé_sans_nom_17);
+      }
+
+      .cls-18 {
+        fill: url(#Dégradé_sans_nom_14-2);
+      }
+
+      .cls-93 {
+        fill: url(#Dégradé_sans_nom_12-44);
+      }
+
+      .cls-94 {
+        fill: #191732;
+      }
+
+      .cls-95 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-96 {
+        fill: url(#Dégradé_sans_nom_12-16);
+      }
+
+      .cls-97 {
+        fill: url(#Dégradé_sans_nom_12-7);
+      }
+
+      .cls-55 {
+        fill: url(#Dégradé_sans_nom_28);
+        opacity: .62;
+      }
+
+      .cls-38 {
+        stroke: #282465;
+        stroke-width: 8px;
+      }
+
+      .cls-98 {
+        fill: #5945b8;
+      }
+    </style>
+    <filter
+       id="drop-shadow-3"
+       x="132.46"
+       y="-14.02"
+       width="673.92"
+       height="673.92"
+       filterUnits="userSpaceOnUse">
+      <feOffset
+         dx="11.34"
+         dy="14.17"
+         id="feOffset1" />
+      <feGaussianBlur
+         result="blur"
+         stdDeviation="22.68"
+         id="feGaussianBlur1" />
+      <feFlood
+         flood-color="#000"
+         flood-opacity=".3"
+         id="feFlood1" />
+      <feComposite
+         in2="blur"
+         operator="in"
+         id="feComposite1" />
+      <feComposite
+         in="SourceGraphic"
+         id="feComposite2" />
+    </filter>
+    <radialGradient
+       id="Dégradé_sans_nom_47"
+       data-name="Dégradé sans nom 47"
+       cx="-4221.52"
+       cy="-3154.51"
+       fx="-4183.45"
+       fy="-3232.99"
+       r="114.39"
+       gradientTransform="matrix(-0.60192304,0.83581616,-0.83581616,-0.60192304,-4794.72,1879.36)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset=".12"
+         stop-color="#fff"
+         id="stop2" />
+      <stop
+         offset=".19"
+         stop-color="#fff"
+         stop-opacity=".96"
+         id="stop3" />
+      <stop
+         offset=".33"
+         stop-color="#fff"
+         stop-opacity=".84"
+         id="stop4" />
+      <stop
+         offset=".51"
+         stop-color="#fff"
+         stop-opacity=".64"
+         id="stop5" />
+      <stop
+         offset=".73"
+         stop-color="#fff"
+         stop-opacity=".37"
+         id="stop6" />
+      <stop
+         offset=".98"
+         stop-color="#fff"
+         stop-opacity=".03"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity="0"
+         id="stop8" />
+    </radialGradient>
+    <radialGradient
+       id="Dégradé_sans_nom_12"
+       data-name="Dégradé sans nom 12"
+       cx="-9486.79"
+       cy="2030.91"
+       fx="-9486.79"
+       fy="2030.91"
+       r="1.2"
+       gradientTransform="translate(-5044.3 -3302.53) rotate(-135) scale(.68)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity="0"
+         id="stop10" />
+    </radialGradient>
+    <radialGradient
+       id="Dégradé_sans_nom_12-2"
+       data-name="Dégradé sans nom 12"
+       cx="-9521.57"
+       cy="2078.34"
+       fx="-9521.57"
+       fy="2078.34"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-3"
+       data-name="Dégradé sans nom 12"
+       cx="-9528.42"
+       cy="2116.29"
+       fx="-9528.42"
+       fy="2116.29"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-4"
+       data-name="Dégradé sans nom 12"
+       cx="-9600.1"
+       cy="2148.43"
+       fx="-9600.1"
+       fy="2148.43"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-5"
+       data-name="Dégradé sans nom 12"
+       cx="-9590.09"
+       cy="2163.19"
+       fx="-9590.09"
+       fy="2163.19"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-6"
+       data-name="Dégradé sans nom 12"
+       cx="-9467.29"
+       cy="2168.27"
+       fx="-9467.29"
+       fy="2168.27"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-7"
+       data-name="Dégradé sans nom 12"
+       cx="-9469.39"
+       cy="2199.08"
+       fx="-9469.39"
+       fy="2199.08"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-8"
+       data-name="Dégradé sans nom 12"
+       cx="-9420.37"
+       cy="2180.87"
+       fx="-9420.37"
+       fy="2180.87"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-9"
+       data-name="Dégradé sans nom 12"
+       cx="-9418.27"
+       cy="2196.98"
+       fx="-9418.27"
+       fy="2196.98"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-10"
+       data-name="Dégradé sans nom 12"
+       cx="-9358.05"
+       cy="2222.19"
+       fx="-9358.05"
+       fy="2222.19"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-11"
+       data-name="Dégradé sans nom 12"
+       cx="-9340.54"
+       cy="2025.41"
+       fx="-9340.54"
+       fy="2025.41"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-12"
+       data-name="Dégradé sans nom 12"
+       cx="-9318.13"
+       cy="2167.57"
+       fx="-9318.13"
+       fy="2167.57"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-13"
+       data-name="Dégradé sans nom 12"
+       cx="-9404.95"
+       cy="2177.09"
+       fx="-9404.95"
+       fy="2177.09"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-14"
+       data-name="Dégradé sans nom 12"
+       cx="-9429.89"
+       cy="2194.1"
+       fx="-9429.89"
+       fy="2194.1"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-15"
+       data-name="Dégradé sans nom 12"
+       cx="-9323.32"
+       cy="2111.34"
+       fx="-9323.32"
+       fy="2111.34"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-16"
+       data-name="Dégradé sans nom 12"
+       cx="-9327.29"
+       cy="2165.19"
+       fx="-9327.29"
+       fy="2165.19"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-17"
+       data-name="Dégradé sans nom 12"
+       cx="-9351.66"
+       cy="2214.5"
+       fx="-9351.66"
+       fy="2214.5"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-18"
+       data-name="Dégradé sans nom 12"
+       cx="-9338.06"
+       cy="2232.08"
+       fx="-9338.06"
+       fy="2232.08"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-19"
+       data-name="Dégradé sans nom 12"
+       cx="-9533.62"
+       cy="2107.37"
+       fx="-9533.62"
+       fy="2107.37"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-20"
+       data-name="Dégradé sans nom 12"
+       cx="-9480.34"
+       cy="2152.15"
+       fx="-9480.34"
+       fy="2152.15"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-21"
+       data-name="Dégradé sans nom 12"
+       cx="-9483.17"
+       cy="2171.99"
+       fx="-9483.17"
+       fy="2171.99"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-22"
+       data-name="Dégradé sans nom 12"
+       cx="-9527.95"
+       cy="2070.53"
+       fx="-9527.95"
+       fy="2070.53"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <clipPath
+       id="clippath">
+      <circle
+         class="cls-37"
+         cx="457.96"
+         cy="309.78"
+         r="248.45"
+         transform="translate(-84.91 414.56) rotate(-45)"
+         id="circle10" />
+    </clipPath>
+    <radialGradient
+       id="Dégradé_sans_nom_12-23"
+       data-name="Dégradé sans nom 12"
+       cx="-9225.37"
+       cy="2139.57"
+       fx="-9225.37"
+       fy="2139.57"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-24"
+       data-name="Dégradé sans nom 12"
+       cx="-9232.22"
+       cy="2177.51"
+       fx="-9232.22"
+       fy="2177.51"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-25"
+       data-name="Dégradé sans nom 12"
+       cx="-9303.9"
+       cy="2209.66"
+       fx="-9303.9"
+       fy="2209.66"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-26"
+       data-name="Dégradé sans nom 12"
+       cx="-9293.88"
+       cy="2224.42"
+       fx="-9293.88"
+       fy="2224.42"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-27"
+       data-name="Dégradé sans nom 12"
+       cx="-9439.98"
+       cy="2024.32"
+       fx="-9439.98"
+       fy="2024.32"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-28"
+       data-name="Dégradé sans nom 12"
+       cx="-9444.89"
+       cy="2044.63"
+       fx="-9444.89"
+       fy="2044.63"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-29"
+       data-name="Dégradé sans nom 12"
+       cx="-9423.88"
+       cy="2034.12"
+       fx="-9423.88"
+       fy="2034.12"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-30"
+       data-name="Dégradé sans nom 12"
+       cx="-9432.28"
+       cy="2096.45"
+       fx="-9432.28"
+       fy="2096.45"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-31"
+       data-name="Dégradé sans nom 12"
+       cx="-9440.22"
+       cy="2228.24"
+       fx="-9440.22"
+       fy="2228.24"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-32"
+       data-name="Dégradé sans nom 12"
+       cx="-9358.05"
+       cy="2161.57"
+       fx="-9358.05"
+       fy="2161.57"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-33"
+       data-name="Dégradé sans nom 12"
+       cx="-9362.95"
+       cy="2178.38"
+       fx="-9362.95"
+       fy="2178.38"
+       r="1.2"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-34"
+       data-name="Dégradé sans nom 12"
+       cx="-9360.55"
+       cy="2156.38"
+       fx="-9360.55"
+       fy="2156.38"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-35"
+       data-name="Dégradé sans nom 12"
+       cx="-9543.64"
+       cy="2095.72"
+       fx="-9543.64"
+       fy="2095.72"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-36"
+       data-name="Dégradé sans nom 12"
+       cx="-9473.91"
+       cy="2156.94"
+       fx="-9473.91"
+       fy="2156.94"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-37"
+       data-name="Dégradé sans nom 12"
+       cx="-9354.88"
+       cy="2119.53"
+       fx="-9354.88"
+       fy="2119.53"
+       r="2.4"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-38"
+       data-name="Dégradé sans nom 12"
+       cx="-3039.66"
+       cy="-1851.13"
+       fx="-3039.66"
+       fy="-1851.13"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-39"
+       data-name="Dégradé sans nom 12"
+       cx="-3046.51"
+       cy="-1813.18"
+       fx="-3046.51"
+       fy="-1813.18"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-40"
+       data-name="Dégradé sans nom 12"
+       cx="-3118.19"
+       cy="-1781.03"
+       fx="-3118.19"
+       fy="-1781.03"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-41"
+       data-name="Dégradé sans nom 12"
+       cx="-3108.17"
+       cy="-1766.28"
+       fx="-3108.17"
+       fy="-1766.28"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-42"
+       data-name="Dégradé sans nom 12"
+       cx="-3254.27"
+       cy="-1966.38"
+       fx="-3254.27"
+       fy="-1966.38"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-43"
+       data-name="Dégradé sans nom 12"
+       cx="-3259.17"
+       cy="-1946.07"
+       fx="-3259.17"
+       fy="-1946.07"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-44"
+       data-name="Dégradé sans nom 12"
+       cx="-3238.17"
+       cy="-1956.57"
+       fx="-3238.17"
+       fy="-1956.57"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-45"
+       data-name="Dégradé sans nom 12"
+       cx="-3246.57"
+       cy="-1894.25"
+       fx="-3246.57"
+       fy="-1894.25"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-46"
+       data-name="Dégradé sans nom 12"
+       cx="-3194.05"
+       cy="-1826.32"
+       fx="-3194.05"
+       fy="-1826.32"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-47"
+       data-name="Dégradé sans nom 12"
+       cx="-3172.34"
+       cy="-1829.12"
+       fx="-3172.34"
+       fy="-1829.12"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-48"
+       data-name="Dégradé sans nom 12"
+       cx="-3177.24"
+       cy="-1812.32"
+       fx="-3177.24"
+       fy="-1812.32"
+       r="1.2"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-49"
+       data-name="Dégradé sans nom 12"
+       cx="-3051.71"
+       cy="-1822.1"
+       fx="-3051.71"
+       fy="-1822.1"
+       r="2.4"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-50"
+       data-name="Dégradé sans nom 12"
+       cx="-3234.8"
+       cy="-1882.75"
+       fx="-3234.8"
+       fy="-1882.75"
+       r="2.4"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-51"
+       data-name="Dégradé sans nom 12"
+       cx="-3239.9"
+       cy="-1968.91"
+       fx="-3239.9"
+       fy="-1968.91"
+       r="2.4"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-52"
+       data-name="Dégradé sans nom 12"
+       cx="-3165.08"
+       cy="-1821.53"
+       fx="-3165.08"
+       fy="-1821.53"
+       r="2.4"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <radialGradient
+       id="Dégradé_sans_nom_12-53"
+       data-name="Dégradé sans nom 12"
+       cx="-3046.04"
+       cy="-1858.94"
+       fx="-3046.04"
+       fy="-1858.94"
+       r="2.4"
+       gradientTransform="matrix(0.22844245,0.64047954,-0.64047954,0.22844245,-188.4,2714.91)"
+       xlink:href="#Dégradé_sans_nom_12" />
+    <linearGradient
+       id="Dégradé_sans_nom_28"
+       data-name="Dégradé sans nom 28"
+       x1="141.17"
+       y1="238.08"
+       x2="237.29"
+       y2="176.73"
+       gradientTransform="translate(209.06,-75.93)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop11" />
+      <stop
+         offset=".15"
+         stop-color="#fbfbfb"
+         id="stop12" />
+      <stop
+         offset=".28"
+         stop-color="#f1f1f1"
+         id="stop13" />
+      <stop
+         offset=".4"
+         stop-color="#dfdfdf"
+         id="stop14" />
+      <stop
+         offset=".52"
+         stop-color="#c7c7c7"
+         id="stop15" />
+      <stop
+         offset=".63"
+         stop-color="#a7a7a7"
+         id="stop16" />
+      <stop
+         offset=".74"
+         stop-color="gray"
+         id="stop17" />
+      <stop
+         offset=".84"
+         stop-color="#525252"
+         id="stop18" />
+      <stop
+         offset=".95"
+         stop-color="#1e1e1e"
+         id="stop19" />
+      <stop
+         offset="1"
+         stop-color="#000"
+         id="stop20" />
+    </linearGradient>
+    <linearGradient
+       id="Dégradé_sans_nom_17"
+       data-name="Dégradé sans nom 17"
+       x1="481.04"
+       y1="-1605.76"
+       x2="541.48"
+       y2="-1605.76"
+       gradientTransform="translate(-479.6 1546.7) rotate(23.89)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#bd1622"
+         stop-opacity=".7"
+         id="stop21" />
+      <stop
+         offset="0"
+         stop-color="#b71622"
+         stop-opacity=".7"
+         id="stop22" />
+      <stop
+         offset=".01"
+         stop-color="#a61622"
+         stop-opacity=".7"
+         id="stop23" />
+      <stop
+         offset=".02"
+         stop-color="#8d1622"
+         stop-opacity=".7"
+         id="stop24" />
+      <stop
+         offset=".23"
+         stop-color="#92212c"
+         stop-opacity=".67"
+         id="stop25" />
+      <stop
+         offset=".44"
+         stop-color="#a2424c"
+         stop-opacity=".57"
+         id="stop26" />
+      <stop
+         offset=".66"
+         stop-color="#be7a81"
+         stop-opacity=".42"
+         id="stop27" />
+      <stop
+         offset=".88"
+         stop-color="#e4c8cb"
+         stop-opacity=".2"
+         id="stop28" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity=".05"
+         id="stop29" />
+    </linearGradient>
+    <linearGradient
+       id="Dégradé_sans_nom_17-2"
+       data-name="Dégradé sans nom 17"
+       x1="-414.09"
+       y1="1507.05"
+       x2="-353.65"
+       y2="1507.05"
+       gradientTransform="rotate(51.27,1444.0197,1803.6761)"
+       xlink:href="#Dégradé_sans_nom_17" />
+    <linearGradient
+       id="Dégradé_sans_nom_17-3"
+       data-name="Dégradé sans nom 17"
+       x1="-313.29"
+       y1="1429.54"
+       x2="-273.85"
+       y2="1429.54"
+       gradientTransform="rotate(51.27,1545.9042,1674.3593)"
+       xlink:href="#Dégradé_sans_nom_17" />
+    <linearGradient
+       id="Dégradé_sans_nom_15"
+       data-name="Dégradé sans nom 15"
+       x1="339.02"
+       y1="375.91"
+       x2="120.53"
+       y2="419.15"
+       gradientTransform="translate(208.46,-75.76)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#fff"
+         id="stop30" />
+      <stop
+         offset=".09"
+         stop-color="#f8f8f8"
+         id="stop31" />
+      <stop
+         offset=".22"
+         stop-color="#e4e4e4"
+         id="stop32" />
+      <stop
+         offset=".37"
+         stop-color="#c5c5c5"
+         id="stop33" />
+      <stop
+         offset=".54"
+         stop-color="#999"
+         id="stop34" />
+      <stop
+         offset=".73"
+         stop-color="#606060"
+         id="stop35" />
+      <stop
+         offset=".92"
+         stop-color="#1c1c1c"
+         id="stop36" />
+      <stop
+         offset="1"
+         stop-color="#000"
+         id="stop37" />
+    </linearGradient>
+    <radialGradient
+       id="Dégradé_sans_nom_14"
+       data-name="Dégradé sans nom 14"
+       cx="-327.77"
+       cy="2080.76"
+       fx="-360.91"
+       fy="2080.76"
+       r="33.2"
+       gradientTransform="translate(783.33 -781.39) rotate(.19) scale(.75 .53)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#1a40b3"
+         id="stop38" />
+      <stop
+         offset=".19"
+         stop-color="#153596"
+         id="stop39" />
+      <stop
+         offset=".59"
+         stop-color="#0b1b4e"
+         id="stop40" />
+      <stop
+         offset="1"
+         stop-color="#000"
+         id="stop41" />
+    </radialGradient>
+    <radialGradient
+       id="Dégradé_sans_nom_14-2"
+       data-name="Dégradé sans nom 14"
+       cx="450.09"
+       cy="3764.57"
+       fx="450.09"
+       fy="3764.57"
+       r="35"
+       gradientTransform="matrix(0.74999588,0.00248709,-0.00232128,0.69999615,73.88,-2514.58)"
+       xlink:href="#Dégradé_sans_nom_14" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#Dégradé_sans_nom_12"
+       id="radialGradient176"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(-0.48083261,-0.48083261,0.48083261,-0.48083261,-5044.3,-3302.53)"
+       cx="-9486.79"
+       cy="2030.91"
+       fx="-9486.79"
+       fy="2030.91"
+       r="1.2" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#Dégradé_sans_nom_17"
+       id="linearGradient176"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="rotate(23.89,-3895.3771,-360.1696)"
+       x1="481.04"
+       y1="-1605.76"
+       x2="541.48"
+       y2="-1605.76" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#Dégradé_sans_nom_14"
+       id="radialGradient177"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.74999588,0.00248709,-0.00175754,0.52999709,783.33,-781.39)"
+       cx="-327.77"
+       cy="2080.76"
+       fx="-360.91"
+       fy="2080.76"
+       r="33.2" />
+  </defs>
+  <g
+     class="cls-60"
+     id="g176">
+    <g
+       id="Calque_1"
+       data-name="Calque 1">
+      <g
+         id="g151"
+         transform="translate(-6.0599491,5.7852708)">
+        <circle
+           class="cls-42"
+           cx="458.19"
+           cy="308.78"
+           r="268.79999"
+           transform="rotate(-45,458.19126,308.78096)"
+           id="circle41" />
+        <path
+           class="cls-94"
+           d="m 706.45,309.69 c 0,24.99 -3.7,49.13 -10.57,71.89 -2.95,9.8 -6.5,19.34 -10.61,28.59 -5.02,11.36 -10.88,22.28 -17.49,32.68 -1.27,2.01 -2.57,4 -3.91,5.97 -3.73,5.5 -7.66,10.84 -11.8,16.01 v 0 c 0,0 -0.01,0.01 -0.01,0.01 -0.71,0.89 -1.42,1.76 -2.15,2.64 -5.05,6.15 -10.41,12.06 -16.04,17.7 -2.41,2.42 -4.87,4.78 -7.37,7.1 -1.67,1.54 -3.36,3.06 -5.08,4.56 -5.14,4.49 -10.47,8.77 -15.97,12.84 -1.83,1.36 -3.69,2.69 -5.56,3.99 -2.81,1.95 -5.66,3.86 -8.54,5.7 -11.56,7.36 -23.78,13.81 -36.54,19.22 -1.07,0.45 -2.14,0.9 -3.2,1.33 -1.63,0.66 -3.27,1.31 -4.93,1.93 -0.14,0.06 -0.28,0.12 -0.42,0.16 -0.06,0.03 -0.12,0.06 -0.18,0.07 -0.03,0.02 -0.07,0.04 -0.11,0.05 h -0.01 c -0.27,0.11 -0.54,0.21 -0.82,0.31 -1.09,0.41 -2.18,0.81 -3.26,1.2 -3.28,1.17 -6.59,2.28 -9.93,3.32 -1.11,0.35 -2.23,0.68 -3.34,1.02 -4.48,1.32 -9.02,2.53 -13.6,3.61 -3.44,0.81 -6.9,1.54 -10.39,2.21 -2.33,0.43 -4.66,0.85 -7.01,1.23 -3.53,0.56 -7.07,1.05 -10.64,1.47 -3.58,0.41 -7.17,0.76 -10.79,1.02 -6.02,0.43 -12.11,0.65 -18.24,0.65 -6.13,0 -12.22,-0.22 -18.24,-0.65 -3.62,-0.26 -7.21,-0.6 -10.78,-1.02 -3.57,-0.42 -7.12,-0.91 -10.64,-1.47 -2.35,-0.38 -4.68,-0.8 -7.01,-1.23 -3.5,-0.66 -6.95,-1.4 -10.39,-2.21 -4.58,-1.08 -9.12,-2.29 -13.6,-3.61 -1.12,-0.33 -2.24,-0.67 -3.34,-1.02 -3.34,-1.05 -6.65,-2.16 -9.93,-3.32 -1.09,-0.39 -2.18,-0.79 -3.26,-1.2 -2.18,-0.82 -4.33,-1.66 -6.47,-2.53 -1.07,-0.43 -2.14,-0.88 -3.2,-1.33 -12.75,-5.41 -24.97,-11.86 -36.54,-19.22 -2.88,-1.84 -5.73,-3.75 -8.54,-5.7 -1.87,-1.3 -3.73,-2.63 -5.56,-3.99 -5.5,-4.07 -10.83,-8.35 -15.97,-12.84 -1.71,-1.5 -3.4,-3.02 -5.08,-4.56 -2.51,-2.32 -4.97,-4.68 -7.37,-7.1 -5.63,-5.64 -10.99,-11.54 -16.04,-17.7 -0.73,-0.88 -1.44,-1.75 -2.15,-2.64 h -0.01 c -5.62,-7.03 -10.86,-14.38 -15.7,-21.99 -24.48,-38.49 -38.66,-84.17 -38.66,-133.15 0,-48.98 13.65,-92.97 37.29,-131 29.58,-47.58 74.77,-84.42 128.42,-103.37 25.89,-9.15 53.75,-14.12 82.78,-14.12 42.33,0 82.18,10.58 117.07,29.24 3.9,2.09 7.74,4.27 11.5,6.56 5.29,3.2 10.45,6.6 15.46,10.17 22.07,15.71 41.45,34.96 57.35,56.89 19.3,26.64 33.44,57.27 40.95,90.41 0.03,0.1 0.06,0.2 0.07,0.3 0.03,0.1 0.05,0.21 0.07,0.31 v 0.03 c 0,0 0.03,0.07 0.03,0.1 0.06,0.22 0.1,0.44 0.15,0.66 3.83,17.33 5.84,35.33 5.84,53.8 z"
+           id="path41" />
+        <path
+           class="cls-53"
+           d="m 310.76,178.96 c 40.96,-54.09 119.54,-66.88 175.53,-28.55 35.41,24.24 53.31,63.12 51.3,102.11 -1.44,2.14 -2.92,4.25 -4.43,6.35 C 494.18,313 439.29,348.89 379.49,364.75 364.95,361.22 350.87,355.11 337.99,346.3 282,307.98 269.8,233.05 310.76,178.96 Z"
+           id="path42"
+           style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_47)" />
+        <g
+           id="g65">
+          <g
+             id="g54">
+            <path
+               class="cls-80"
+               d="m 501.43,286.49 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path43"
+               style="fill:url(#radialGradient176)" />
+            <path
+               class="cls-62"
+               d="m 541.01,280.4 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path44"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-2)" />
+            <path
+               class="cls-75"
+               d="m 562.58,265.43 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path45"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-3)" />
+            <path
+               class="cls-74"
+               d="m 612.56,284.46 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path46"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-4)" />
+            <path
+               class="cls-35"
+               d="m 614.85,272.53 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path47"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-5)" />
+            <path
+               class="cls-68"
+               d="m 558.17,210.96 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path48"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-6)" />
+            <path
+               class="cls-97"
+               d="m 574.02,197.14 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path49"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-7)" />
+            <path
+               class="cls-69"
+               d="m 541.65,182.31 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path50"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-8)" />
+            <path
+               class="cls-64"
+               d="m 548.39,173.54 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path51"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-9)" />
+            <path
+               class="cls-66"
+               d="m 531.54,132.41 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path52"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-10)" />
+            <path
+               class="cls-56"
+               d="m 428.37,218.72 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path53"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-11)" />
+            <path
+               class="cls-65"
+               d="m 486.02,139.49 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path54"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-12)" />
+          </g>
+          <g
+             class="cls-19"
+             id="g64">
+            <path
+               class="cls-88"
+               d="m 532.99,176.12 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.52 3.86,-0.83 2.35,-2.35 z"
+               id="path55"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-13)" />
+            <path
+               class="cls-24"
+               d="m 553.19,179.94 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path56"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-14)" />
+            <path
+               class="cls-32"
+               d="m 462.04,168.48 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path57"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-15)" />
+            <path
+               class="cls-96"
+               d="m 489.87,144.46 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path58"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-16)" />
+            <path
+               class="cls-81"
+               d="m 525.35,132.45 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path59"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-17)" />
+            <path
+               class="cls-85"
+               d="m 527.26,117.44 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path60"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-18)" />
+            <path
+               class="cls-90"
+               d="m 561.37,271.63 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path61"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-19)" />
+            <path
+               class="cls-31"
+               d="m 557.28,224.42 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.52 3.86,-0.83 2.35,-2.35 z"
+               id="path62"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-20)" />
+            <path
+               class="cls-76"
+               d="m 568.2,216.23 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path63"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-21)" />
+            <path
+               class="cls-21"
+               d="m 540.91,286.64 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path64"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-22)" />
+          </g>
+        </g>
+        <g
+           class="cls-95"
+           clip-path="url(#clippath)"
+           id="g95">
+          <g
+             id="g94">
+            <path
+               class="cls-14"
+               d="m 1427.34,283 -691.14,51.87 -196.6,-2.26 -156.94,8.77 -102.18,-13.79 -13.04,-2.39 -8.57,-8.35 -64.75,-58.53 -425.89,147.72 v 207.93 c 0,0 1659.11,0 1659.11,0 v -51.03 c -0.18,-5.13 -0.2,-10.3 0,-15.53 V 282.99 Z"
+               id="path65" />
+            <g
+               id="g73">
+              <polygon
+                 class="cls-17"
+                 points="1398.43,446.59 1180.53,440.24 1189.16,435.85 1350.46,439.14 1378.72,428.95 833.57,422.33 723.18,428.95 1134.31,436.93 1126.69,438.67 935.67,436.92 917.59,446.59 1379.87,452.55 "
+                 id="polygon65" />
+              <polygon
+                 class="cls-17"
+                 points="689.48,457.4 437.37,457.4 400.24,465.93 159.79,466.97 289.82,454.96 697.48,452.54 "
+                 id="polygon66" />
+              <polygon
+                 class="cls-9"
+                 points="936.34,460.44 848.61,473.17 -269.83,494.29 -231.79,471.44 "
+                 id="polygon67" />
+              <polygon
+                 class="cls-9"
+                 points="911.57,437.48 869.07,448.24 553.24,444.45 613.97,435.32 "
+                 id="polygon68" />
+              <polygon
+                 class="cls-7"
+                 points="1427.33,325.66 1427.33,322.58 734.07,363.33 "
+                 id="polygon69" />
+              <polygon
+                 class="cls-16"
+                 points="688.57,503.19 699.6,485.27 853.21,475.71 846.75,483.57 755.44,488.43 749.72,503.19 "
+                 id="polygon70" />
+              <polygon
+                 class="cls-16"
+                 points="589.9,491.28 593.18,505.76 617.48,505.36 617.48,489.65 "
+                 id="polygon71" />
+              <polygon
+                 class="cls-15"
+                 points="-416.12,439.86 293.67,400.83 312.11,385.77 -461.48,437.42 -616.26,429.16 -616.26,442.14 -251.96,452.63 "
+                 id="polygon72" />
+              <polygon
+                 class="cls-16"
+                 points="41.87,420.73 42.4,412.71 104.3,409.31 107.21,404.28 -2.97,410.27 -2.97,419.44 "
+                 id="polygon73" />
+            </g>
+            <path
+               class="cls-13"
+               d="m 1427.33,496.54 -1659.11,45.01 v 72.42 c 0,0 1659.11,0 1659.11,0 v -51.03 c -0.18,-5.13 -0.2,-10.3 0,-15.53 v -50.88 z"
+               id="path73" />
+            <polygon
+               class="cls-5"
+               points="-231.78,613.97 1427.33,613.97 1427.33,579.94 170.16,561.76 -231.78,610.51 "
+               id="polygon74" />
+            <path
+               class="cls-5"
+               d="m -150.14,559.2 345.19,-19.81 c 0,0 262.17,10.12 264.18,10.52 2.01,0.4 -300.09,9.29 -300.09,9.29 l -302.44,12.63 z"
+               id="path74" />
+            <polygon
+               class="cls-4"
+               points="393.72,527.49 387.34,546.35 279.06,542.65 284.71,531.41 "
+               id="polygon75" />
+            <polygon
+               class="cls-4"
+               points="446.56,524.88 429.84,548.61 410.5,546.69 423.61,526.41 "
+               id="polygon76" />
+            <polygon
+               class="cls-4"
+               points="470.16,566.77 489.08,524.06 446.56,524.88 437.7,546.69 459.23,549.91 459.23,566.77 "
+               id="polygon77" />
+            <polygon
+               class="cls-4"
+               points="538.6,566.77 566.4,521.61 556.93,521.61 527.32,566.77 "
+               id="polygon78" />
+            <polygon
+               class="cls-17"
+               points="877.33,553.94 1109.5,566.77 559.14,566.77 616.49,553.93 "
+               id="polygon79" />
+            <polygon
+               class="cls-4"
+               points="251.19,556.47 249.1,563.13 170.16,561.76 159.14,559.2 "
+               id="polygon80" />
+            <polygon
+               class="cls-4"
+               points="-231.78,589.38 -122.32,589.38 -119.82,596.93 -9.48,583.81 0.75,566.21 -143.3,571.82 -231.78,585.17 "
+               id="polygon81" />
+            <polygon
+               class="cls-4"
+               points="58.18,563.13 51,576.21 18.22,580.19 24.12,564.32 "
+               id="polygon82" />
+            <polygon
+               class="cls-17"
+               points="914.11,594.99 696.21,586.65 704.84,580.89 866.14,585.21 894.4,571.83 349.25,563.13 238.86,571.83 649.99,582.3 642.37,584.59 451.35,582.3 433.27,594.99 895.55,602.82 "
+               id="polygon83" />
+            <polygon
+               class="cls-11"
+               points="589.9,597.64 569.76,613.97 954.34,613.97 962.37,609.19 "
+               id="polygon84" />
+            <polygon
+               class="cls-12"
+               points="-231.78,613.97 -62.79,613.97 -46.95,609.19 205.16,609.19 213.16,602.81 -194.5,605.99 -231.78,610.51 "
+               id="polygon85" />
+            <polygon
+               class="cls-11"
+               points="7.19,613.97 144.65,613.97 9.41,612.29 "
+               id="polygon86" />
+            <polygon
+               class="cls-11"
+               points="427.25,583.03 384.75,597.16 68.92,592.18 129.65,580.19 "
+               id="polygon87" />
+            <polygon
+               class="cls-6"
+               points="1275.81,595 451.35,582.3 433.27,594.99 1131.59,609.19 "
+               id="polygon88" />
+            <polygon
+               class="cls-8"
+               points="492.36,611.4 449.7,612.29 455.3,610.51 "
+               id="polygon89" />
+            <polygon
+               class="cls-8"
+               points="493.37,612.96 493.96,613.64 484.32,613.64 485.7,612.29 "
+               id="polygon90" />
+            <polygon
+               class="cls-8"
+               points="494.82,578.17 486.81,580.99 487.75,578.17 "
+               id="polygon91" />
+            <polygon
+               class="cls-8"
+               points="404.07,596.69 410.19,595.11 412.33,595.74 403.16,597.64 "
+               id="polygon92" />
+            <polygon
+               class="cls-8"
+               points="161.31,597.16 159.14,595.54 163.47,595.54 "
+               id="polygon93" />
+            <polygon
+               class="cls-8"
+               points="236.31,609.7 226.28,608.39 246.34,609.7 "
+               id="polygon94" />
+          </g>
+        </g>
+        <g
+           id="g110">
+          <g
+             id="g105">
+            <path
+               class="cls-51"
+               d="m 427.88,108.31 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path95"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-23)" />
+            <path
+               class="cls-77"
+               d="m 449.45,93.34 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path96"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-24)" />
+            <path
+               class="cls-49"
+               d="m 499.44,112.37 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path97"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-25)" />
+            <path
+               class="cls-30"
+               d="m 501.72,100.45 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path98"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-26)" />
+            <path
+               class="cls-61"
+               d="m 475.72,267.12 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path99"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-27)" />
+            <path
+               class="cls-33"
+               d="m 487.86,259.71 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path100"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-28)" />
+            <path
+               class="cls-84"
+               d="m 472.69,254.65 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path101"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-29)" />
+            <path
+               class="cls-92"
+               d="m 506.74,228.69 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path102"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-30)" />
+            <path
+               class="cls-79"
+               d="m 574.02,169.06 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path103"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-31)" />
+            <path
+               class="cls-50"
+               d="m 502.36,161.6 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.76 1.93,-0.42 1.17,-1.17 z"
+               id="path104"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-32)" />
+            <path
+               class="cls-89"
+               d="m 512.81,155.87 c -0.76,-0.76 -1.93,0.42 -1.17,1.17 0.76,0.75 1.93,-0.42 1.17,-1.17 z"
+               id="path105"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-33)" />
+          </g>
+          <g
+             class="cls-19"
+             id="g109">
+            <path
+               class="cls-67"
+               d="m 501.64,164.71 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path106"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-34)" />
+            <path
+               class="cls-58"
+               d="m 560.59,282.06 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.51 3.86,-0.83 2.35,-2.35 z"
+               id="path107"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-35)" />
+            <path
+               class="cls-3"
+               d="m 556.5,219.02 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.52 3.86,-0.83 2.35,-2.35 z"
+               id="path108"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-36)" />
+            <path
+               class="cls-72"
+               d="m 481.18,179.72 c -1.51,-1.51 -3.86,0.83 -2.35,2.35 1.51,1.52 3.86,-0.83 2.35,-2.35 z"
+               id="path109"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-37)" />
+          </g>
+        </g>
+        <g
+           id="g126">
+          <g
+             id="g120">
+            <path
+               class="cls-52"
+               d="m 302.74,342.46 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path110"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-38)" />
+            <path
+               class="cls-2"
+               d="m 276.84,346.75 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path111"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-39)" />
+            <path
+               class="cls-73"
+               d="m 239.82,308.13 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path112"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-40)" />
+            <path
+               class="cls-82"
+               d="m 232.65,317.93 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path113"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-41)" />
+            <path
+               class="cls-57"
+               d="m 327.56,178.47 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path114"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-42)" />
+            <path
+               class="cls-25"
+               d="m 313.42,179.97 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path115"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-43)" />
+            <path
+               class="cls-93"
+               d="m 324.96,191.04 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path116"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-44)" />
+            <path
+               class="cls-45"
+               d="m 283.07,199.91 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path117"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-45)" />
+            <path
+               class="cls-26"
+               d="m 251.52,249.12 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path118"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-46)" />
+            <path
+               class="cls-27"
+               d="m 258.28,262.4 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path119"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-47)" />
+            <path
+               class="cls-83"
+               d="m 246.38,263.1 c 0.36,1.01 1.92,0.45 1.56,-0.56 -0.36,-1.01 -1.92,-0.45 -1.56,0.56 z"
+               id="path120"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-48)" />
+          </g>
+          <g
+             class="cls-19"
+             id="g125">
+            <path
+               class="cls-1"
+               d="m 280.58,341.65 c 0.72,2.01 3.85,0.9 3.13,-1.12 -0.72,-2.02 -3.85,-0.9 -3.13,1.12 z"
+               id="path121"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-49)" />
+            <path
+               class="cls-91"
+               d="m 277.6,210.37 c 0.72,2.01 3.85,0.9 3.13,-1.12 -0.72,-2.01 -3.85,-0.9 -3.13,1.12 z"
+               id="path122"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-50)" />
+            <path
+               class="cls-86"
+               d="m 331.69,187.39 c 0.72,2.01 3.85,0.9 3.13,-1.12 -0.72,-2.01 -3.85,-0.9 -3.13,1.12 z"
+               id="path123"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-51)" />
+            <path
+               class="cls-29"
+               d="m 254.29,269.08 c 0.72,2.01 3.85,0.9 3.13,-1.12 -0.72,-2.01 -3.85,-0.9 -3.13,1.12 z"
+               id="path124"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-52)" />
+            <path
+               class="cls-63"
+               d="m 305.51,336.86 c 0.72,2.01 3.85,0.9 3.13,-1.12 -0.72,-2.02 -3.85,-0.9 -3.13,1.12 z"
+               id="path125"
+               style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_12-53)" />
+          </g>
+        </g>
+        <path
+           class="cls-34"
+           d="m 721,345.49 -27.34,-23.52 -11.06,12.86 27.34,23.52 c 0.73,0.63 1.63,1.02 2.58,1.14 l 6.73,0.83 c 3.32,0.41 5.99,-2.69 5.09,-5.92 l -1.82,-6.53 c -0.26,-0.93 -0.79,-1.75 -1.51,-2.38 z"
+           id="path126" />
+        <rect
+           class="cls-34"
+           x="333.03"
+           y="207.98"
+           width="122.59"
+           height="37.400002"
+           transform="rotate(-89.81,394.35016,226.67369)"
+           id="rect126" />
+        <rect
+           class="cls-87"
+           x="389.82999"
+           y="167.38"
+           width="9.25"
+           height="42.150002"
+           transform="rotate(-89.81,394.47209,188.45501)"
+           id="rect127" />
+        <path
+           class="cls-34"
+           d="m 333.62,104.69 h 90.31 c 15.12,0 27.39,12.27 27.39,27.39 v 33.6 H 333.61 v -60.99 0 z"
+           transform="rotate(0.19,383.1967,132.04984)"
+           id="path127" />
+        <path
+           class="cls-55"
+           d="m 333.62,104.69 h 90.31 c 15.12,0 27.39,12.27 27.39,27.39 v 33.6 H 333.61 v -60.99 0 z"
+           transform="rotate(0.19,383.1967,132.04984)"
+           id="path128"
+           style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_28)" />
+        <polygon
+           class="cls-59"
+           points="370.39,184.11 370.45,165.61 418.6,165.85 418.54,184.34 "
+           id="polygon128" />
+        <polygon
+           class="cls-22"
+           points="370.18,247.39 370.24,228.9 418.4,229.13 418.34,247.62 "
+           id="polygon129" />
+        <rect
+           class="cls-39"
+           x="550.03998"
+           y="293.79999"
+           width="79.900002"
+           height="14.22"
+           transform="rotate(-20.33,590.1176,300.95589)"
+           id="rect129" />
+        <circle
+           class="cls-71"
+           cx="638.16998"
+           cy="285.57999"
+           r="30.219999"
+           id="circle129" />
+        <circle
+           class="cls-48"
+           cx="638.16998"
+           cy="285.57999"
+           r="30.219999"
+           id="circle130"
+           style="fill:url(#linearGradient176)" />
+        <circle
+           class="cls-23"
+           cx="638.16998"
+           cy="285.57999"
+           r="11.45"
+           id="circle131" />
+        <rect
+           class="cls-39"
+           x="513.97998"
+           y="130.22"
+           width="89.910004"
+           height="14.22"
+           transform="rotate(-62.27,558.9466,137.3277)"
+           id="rect131" />
+        <line
+           class="cls-36"
+           x1="450.54001"
+           y1="378.54999"
+           x2="450.29001"
+           y2="456.57999"
+           id="line131" />
+        <polyline
+           class="cls-36"
+           points="585.7 452.83 536.7 378.82 349.8 378.22 332.6 452.02"
+           id="polyline131" />
+        <rect
+           class="cls-39"
+           x="469.47"
+           y="230.31"
+           width="79.900002"
+           height="14.22"
+           transform="rotate(-66.48,509.40133,237.4305)"
+           id="rect132" />
+        <circle
+           class="cls-71"
+           cx="531.76001"
+           cy="192.06"
+           r="30.219999"
+           transform="rotate(-73.53,531.73723,192.06335)"
+           id="circle132" />
+        <path
+           class="cls-34"
+           d="m 333.02,285.22 h 212.8 c 5.04,0 9.14,4.09 9.14,9.14 v 61.69 H 333.02 Z"
+           transform="rotate(0.19,434.7613,312.89872)"
+           id="path132" />
+        <path
+           class="cls-34"
+           d="m 332.88,356.05 h 221.94 c 0,9.36 -7.6,16.96 -16.96,16.96 H 349.85 c -9.36,0 -16.96,-7.6 -16.96,-16.96 v 0 z"
+           transform="rotate(0.19,434.8313,355.11662)"
+           id="path133" />
+        <circle
+           class="cls-47"
+           cx="531.76001"
+           cy="192.06"
+           r="30.219999"
+           transform="rotate(-73.53,531.73723,192.06335)"
+           id="circle133"
+           style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_17-2)" />
+        <circle
+           class="cls-23"
+           cx="531.76001"
+           cy="192.06"
+           r="11.45"
+           id="circle134" />
+        <path
+           class="cls-34"
+           d="m 661.86,29.61 -43.67,20.73 c -3.26,1.55 -5.65,4.47 -6.52,7.97 l -5.38,21.7 -21.82,-5.41 4.26,-17.16 c 3.35,-13.52 13.18,-24.5 26.24,-29.34 l 15.38,-5.69 c 2.91,-1.08 6.11,-1.14 9.06,-0.17 z"
+           id="path134" />
+        <path
+           class="cls-34"
+           d="m 678.64,74.24 -45.67,15.83 c -3.41,1.18 -7.16,0.77 -10.24,-1.12 l -19.05,-11.7 -11.77,19.15 15.07,9.26 c 11.87,7.29 26.58,8.24 39.28,2.52 l 14.96,-6.73 c 2.83,-1.27 5.15,-3.47 6.58,-6.23 l 10.84,-20.99 z"
+           id="path135" />
+        <path
+           class="cls-70"
+           d="m 490.4,438.16 c 0,2.26 -4.2,4.11 -4.59,6.26 -0.39,2.21 2.89,5.4 2.13,7.46 -0.77,2.1 -5.35,2.4 -6.46,4.3 -1.11,1.9 0.87,6.05 -0.56,7.74 -1.43,1.69 -5.84,0.42 -7.54,1.84 -1.7,1.42 -1.23,5.98 -3.16,7.09 -1.91,1.1 -5.61,-1.6 -7.71,-0.85 -2.07,0.74 -3.19,5.19 -5.4,5.57 -2.21,0.38 -4.7,-3.44 -6.96,-3.44 -2.26,0 -4.83,3.78 -6.98,3.4 -2.21,-0.39 -3.31,-4.85 -5.37,-5.61 -2.1,-0.77 -5.82,1.91 -7.72,0.8 -1.9,-1.11 -1.43,-5.68 -3.11,-7.11 -1.69,-1.43 -6.11,-0.18 -7.53,-1.89 -1.42,-1.71 0.6,-5.81 -0.51,-7.74 -1.1,-1.91 -5.67,-2.24 -6.43,-4.34 -0.76,-2.1 2.56,-5.24 2.18,-7.45 -0.37,-2.15 -4.55,-4.03 -4.55,-6.29 0,-2.26 4.2,-4.11 4.59,-6.26 0.39,-2.21 -2.89,-5.4 -2.13,-7.46 0.76,-2.06 5.35,-2.4 6.46,-4.3 1.11,-1.9 -0.87,-6.05 0.56,-7.74 1.43,-1.69 5.84,-0.42 7.54,-1.84 1.7,-1.42 1.23,-5.98 3.16,-7.09 1.93,-1.11 5.61,1.6 7.71,0.85 2.07,-0.74 3.19,-5.19 5.4,-5.57 2.21,-0.38 4.7,3.44 6.96,3.44 2.26,0 4.83,-3.78 6.98,-3.4 2.21,0.39 3.31,4.85 5.37,5.61 2.06,0.76 5.82,-1.91 7.72,-0.8 1.9,1.11 1.43,5.68 3.11,7.11 1.69,1.43 6.11,0.18 7.53,1.89 1.42,1.7 -0.6,5.81 0.51,7.74 1.1,1.91 5.67,2.24 6.43,4.34 0.76,2.1 -2.56,5.24 -2.18,7.45 0.38,2.21 4.55,4.03 4.55,6.29 z"
+           id="path136" />
+        <circle
+           class="cls-34"
+           cx="450.26999"
+           cy="438.03"
+           r="14.44"
+           transform="rotate(-72.98,450.26221,438.03266)"
+           id="circle136" />
+        <circle
+           class="cls-71"
+           cx="585.97998"
+           cy="86.120003"
+           r="19.719999"
+           transform="rotate(-73.53,585.95798,86.135395)"
+           id="circle137" />
+        <circle
+           class="cls-46"
+           cx="585.97998"
+           cy="86.120003"
+           r="19.719999"
+           transform="rotate(-73.53,585.95798,86.135395)"
+           id="circle138"
+           style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_17-3)" />
+        <circle
+           class="cls-23"
+           cx="585.97998"
+           cy="86.120003"
+           r="7.4699998"
+           id="circle139" />
+        <line
+           class="cls-38"
+           x1="440.03"
+           y1="448.20999"
+           x2="460.51999"
+           y2="427.85001"
+           id="line139" />
+        <g
+           id="g140">
+          <path
+             class="cls-70"
+             d="m 610.59,438.5 c 0,2.26 -4.2,4.11 -4.59,6.26 -0.39,2.21 2.89,5.4 2.13,7.46 -0.76,2.06 -5.35,2.4 -6.46,4.3 -1.12,1.92 0.87,6.05 -0.56,7.74 -1.43,1.69 -5.84,0.42 -7.54,1.84 -1.7,1.42 -1.23,5.98 -3.16,7.09 -1.91,1.1 -5.61,-1.6 -7.71,-0.85 -2.07,0.74 -3.19,5.19 -5.4,5.57 -2.21,0.38 -4.7,-3.44 -6.96,-3.44 -2.26,0 -4.83,3.78 -6.98,3.4 -2.21,-0.39 -3.31,-4.85 -5.37,-5.61 -2.06,-0.76 -5.82,1.91 -7.72,0.8 -1.9,-1.11 -1.43,-5.68 -3.11,-7.11 -1.68,-1.43 -6.11,-0.18 -7.53,-1.89 -1.42,-1.7 0.6,-5.81 -0.51,-7.74 -1.11,-1.93 -5.67,-2.24 -6.43,-4.34 -0.76,-2.1 2.56,-5.24 2.18,-7.45 -0.37,-2.15 -4.55,-4.03 -4.55,-6.29 0,-2.26 4.2,-4.11 4.59,-6.26 0.39,-2.21 -2.89,-5.4 -2.13,-7.46 0.77,-2.1 5.35,-2.4 6.46,-4.3 1.12,-1.92 -0.87,-6.05 0.56,-7.74 1.43,-1.69 5.84,-0.42 7.54,-1.84 1.7,-1.42 1.23,-5.98 3.16,-7.09 1.93,-1.11 5.61,1.6 7.71,0.85 2.07,-0.74 3.19,-5.19 5.4,-5.57 2.15,-0.37 4.7,3.44 6.96,3.44 2.26,0 4.83,-3.78 6.98,-3.4 2.21,0.39 3.31,4.85 5.37,5.61 2.06,0.76 5.82,-1.91 7.72,-0.8 1.92,1.12 1.43,5.68 3.11,7.11 1.69,1.43 6.11,0.18 7.53,1.89 1.42,1.7 -0.6,5.81 0.51,7.74 1.11,1.93 5.67,2.24 6.43,4.34 0.74,2.07 -2.56,5.24 -2.18,7.45 0.37,2.15 4.55,4.03 4.55,6.29 z"
+             id="path139" />
+          <circle
+             class="cls-34"
+             cx="570.46002"
+             cy="438.37"
+             r="14.44"
+             transform="rotate(-72.98,570.44376,438.36078)"
+             id="circle140" />
+          <line
+             class="cls-38"
+             x1="560.21002"
+             y1="448.54999"
+             x2="580.70001"
+             y2="428.17999"
+             id="line140" />
+        </g>
+        <path
+           class="cls-70"
+           d="m 378.59,437.84 c 0,2.26 -4.2,4.11 -4.59,6.26 -0.39,2.15 2.89,5.4 2.13,7.46 -0.77,2.1 -5.35,2.4 -6.46,4.3 -1.11,1.9 0.87,6.05 -0.56,7.74 -1.43,1.69 -5.84,0.42 -7.54,1.84 -1.7,1.42 -1.23,5.98 -3.16,7.09 -1.91,1.1 -5.61,-1.6 -7.71,-0.85 -2.07,0.74 -3.19,5.19 -5.4,5.57 -2.21,0.38 -4.7,-3.44 -6.96,-3.44 -2.26,0 -4.83,3.78 -6.98,3.4 -2.21,-0.39 -3.31,-4.85 -5.37,-5.61 -2.1,-0.77 -5.82,1.91 -7.72,0.8 -1.92,-1.12 -1.43,-5.68 -3.11,-7.11 -1.69,-1.43 -6.11,-0.18 -7.53,-1.89 -1.42,-1.7 0.6,-5.81 -0.51,-7.74 -1.1,-1.91 -5.67,-2.24 -6.43,-4.34 -0.76,-2.1 2.56,-5.24 2.18,-7.45 -0.38,-2.21 -4.55,-4.03 -4.55,-6.29 0,-2.26 4.2,-4.11 4.59,-6.26 0.39,-2.15 -2.89,-5.4 -2.13,-7.46 0.77,-2.1 5.35,-2.4 6.46,-4.3 1.11,-1.9 -0.87,-6.05 0.56,-7.74 1.43,-1.69 5.84,-0.42 7.54,-1.84 1.7,-1.42 1.23,-5.98 3.16,-7.09 1.91,-1.1 5.61,1.6 7.71,0.85 2.07,-0.74 3.19,-5.19 5.4,-5.57 2.15,-0.37 4.7,3.44 6.96,3.44 2.26,0 4.83,-3.78 6.98,-3.4 2.21,0.39 3.31,4.85 5.37,5.61 2.06,0.76 5.82,-1.91 7.72,-0.8 1.9,1.11 1.43,5.68 3.11,7.11 1.68,1.43 6.11,0.18 7.53,1.89 1.42,1.7 -0.6,5.81 0.51,7.74 1.1,1.91 5.67,2.24 6.43,4.34 0.76,2.1 -2.56,5.24 -2.18,7.45 0.37,2.15 4.55,4.03 4.55,6.29 z"
+           id="path140" />
+        <circle
+           class="cls-34"
+           cx="338.45999"
+           cy="437.70999"
+           r="14.44"
+           transform="rotate(-72.98,338.45508,437.70786)"
+           id="circle141" />
+        <line
+           class="cls-38"
+           x1="328.22"
+           y1="447.89001"
+           x2="348.70999"
+           y2="427.53"
+           id="line141" />
+        <path
+           class="cls-87"
+           d="m 662.95,307.09 h 22.89 c 4.69,0 8.49,3.8 8.49,8.49 v 9.31 c 0,4.69 -3.8,8.49 -8.49,8.49 h -22.89 v -26.3 0 z"
+           transform="rotate(40.71,678.59162,320.18539)"
+           id="path141" />
+        <rect
+           class="cls-59"
+           x="651.90002"
+           y="277.66"
+           width="19.09"
+           height="55.560001"
+           rx="9.3400002"
+           ry="9.3400002"
+           transform="rotate(40.71,661.38521,305.3802)"
+           id="rect141" />
+        <path
+           class="cls-34"
+           d="m 333.17,266.4 h 162.55 c 10.35,0 18.76,8.4 18.76,18.76 H 333.17 Z"
+           transform="rotate(0.19,413.58235,270.71581)"
+           id="path142" />
+        <path
+           class="cls-98"
+           d="m 351.99,247.58 h 106.05 c 10.35,0 18.76,8.4 18.76,18.76 H 333.24 c 0,-10.35 8.4,-18.76 18.76,-18.76 z"
+           transform="rotate(0.19,395.45396,249.63686)"
+           id="path143" />
+        <path
+           class="cls-54"
+           d="m 333.02,285.22 h 212.8 c 5.04,0 9.14,4.09 9.14,9.14 v 61.69 H 333.02 Z"
+           transform="rotate(0.19,434.7613,312.89872)"
+           id="path144"
+           style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_15)" />
+        <g
+           id="g145">
+          <path
+             class="cls-70"
+             d="m 490.62,312.2 h 28.22 v 29.86 h -28.22 c -5.26,0 -9.53,-4.27 -9.53,-9.53 v -10.81 c 0,-5.26 4.27,-9.53 9.53,-9.53 z"
+             transform="rotate(0.19,489.05146,318.83985)"
+             id="path145" />
+          <rect
+             class="cls-20"
+             x="515.84998"
+             y="312.26001"
+             width="2.99"
+             height="29.860001"
+             transform="rotate(0.19,504.12928,318.81485)"
+             id="rect145" />
+        </g>
+        <g
+           class="cls-78"
+           id="g146">
+          <path
+             class="cls-41"
+             d="m 407.09,324.09 c 0.27,-1.98 -3.1,-3.83 -6.15,-5.08 -0.13,-5.02 -2.11,-9.75 -5.63,-13.36 -4.18,-4.29 -10,-6.46 -15.98,-5.94 -0.59,0.05 -1.17,0.13 -1.73,0.22 -2.99,0.52 -5.78,1.71 -8.21,3.47 -4.04,-2.57 -6.92,-3.35 -8.13,-2.2 -1.24,1.19 -0.43,4.33 2.29,8.85 -0.31,0.57 -0.59,1.15 -0.84,1.74 -0.23,0.56 -0.44,1.12 -0.62,1.7 -4.82,0.49 -7.59,1.66 -7.82,3.33 -0.23,1.68 2.28,3.61 7.08,5.44 0.08,0.58 0.18,1.16 0.31,1.73 0.81,3.54 2.59,6.79 5.13,9.4 2.79,2.87 6.27,4.78 10.13,5.59 0.49,0.1 0.99,0.19 1.5,0.26 2.59,0.34 5.18,0.18 7.7,-0.48 1.31,-0.34 2.58,-0.83 3.79,-1.43 0,0 0,0 0,0 1.83,1.17 4.02,2.37 5.76,2.73 1.04,0.22 1.93,0.14 2.5,-0.41 1.42,-1.37 -0.02,-4.84 -1.61,-7.69 1.14,-1.41 2.06,-2.96 2.77,-4.61 3.42,-0.36 7.46,-1.22 7.74,-3.28 z m -6.4,-1.36 c 0.12,-0.76 0.2,-1.53 0.23,-2.31 2.86,1.22 4.41,2.46 4.28,3.41 -0.14,0.99 -2.08,1.77 -5.33,2.17 0.36,-1.06 0.64,-2.15 0.82,-3.28 z m -5.02,10.3 c 1.46,2.7 1.9,4.61 1.21,5.27 -0.73,0.7 -2.78,0.08 -5.65,-1.68 1.33,-0.8 2.58,-1.74 3.71,-2.83 0.25,-0.25 0.5,-0.5 0.74,-0.76 z m -31.36,-24.24 c -1.87,-3.2 -2.51,-5.46 -1.73,-6.2 0.76,-0.73 2.82,-0.11 5.71,1.68 -0.38,0.32 -0.76,0.66 -1.12,1.01 -1.1,1.07 -2.05,2.24 -2.86,3.51 z m -0.53,3.47 c 0.15,-0.35 0.31,-0.7 0.48,-1.04 2.59,4.05 6.33,8.7 10.67,13.25 -4.8,-0.87 -9.2,-1.98 -12.53,-3.18 -0.28,-3.06 0.19,-6.19 1.38,-9.02 z m -7.63,4.84 c 0.14,-1.04 2.16,-1.84 5.56,-2.23 -0.46,1.94 -0.64,3.96 -0.51,5.96 -3.36,-1.33 -5.2,-2.68 -5.05,-3.73 z m 37.98,15.86 c -1.2,1.17 -2.54,2.16 -3.99,2.96 -3.26,-2.17 -7.19,-5.47 -11.21,-9.4 0.3,0.04 0.6,0.09 0.91,0.13 6.77,0.93 13.17,1.22 18.2,0.84 -0.95,2.02 -2.26,3.87 -3.9,5.47 z M 377.8,301.08 c 0.53,-0.09 1.07,-0.16 1.62,-0.21 1.86,-0.16 3.71,-0.05 5.49,0.33 3.6,0.75 6.93,2.56 9.56,5.27 3.43,3.52 5.31,8.16 5.31,13.07 0,1 -0.08,2.02 -0.24,3.01 -0.2,1.24 -0.52,2.44 -0.95,3.59 -4.82,0.41 -11.52,0.1 -18.58,-0.87 -0.92,-0.13 -1.85,-0.27 -2.76,-0.41 -0.34,-0.35 -0.68,-0.7 -1.02,-1.05 -4.66,-4.85 -8.71,-9.86 -11.25,-13.9 0.83,-1.38 1.83,-2.64 3,-3.79 2.71,-2.64 6.11,-4.38 9.82,-5.03 z m 8.04,36.57 c -2.38,0.63 -4.82,0.78 -7.25,0.46 -4.2,-0.56 -7.99,-2.46 -10.95,-5.5 -2.4,-2.46 -4.07,-5.52 -4.84,-8.85 -0.08,-0.34 -0.14,-0.68 -0.2,-1.02 2.76,0.97 6.06,1.86 9.64,2.61 1.41,0.3 2.87,0.57 4.35,0.81 4.22,4.25 8.5,7.9 12.21,10.43 -0.95,0.43 -1.94,0.8 -2.96,1.06 z"
+             id="path146" />
+        </g>
+        <path
+           class="cls-10"
+           d="m 519.31,309.09 c 14.58,0.05 26.37,8.44 26.34,18.76 -0.03,10.31 -11.88,18.63 -26.46,18.58"
+           id="path147"
+           style="fill:url(#radialGradient177)" />
+        <polygon
+           class="cls-44"
+           points="333.53,165.49 333.72,104.5 369.8,104.62 415.11,165.76 "
+           id="polygon147" />
+        <circle
+           class="cls-22"
+           cx="432.60001"
+           cy="324.67001"
+           r="5.3600001"
+           id="circle147" />
+        <circle
+           class="cls-28"
+           cx="451.04001"
+           cy="324.92999"
+           r="5.3600001"
+           id="circle148" />
+        <g
+           id="g150">
+          <path
+             class="cls-40"
+             d="m 416.12,136.57 c 0,1.69 -0.2,3.33 -0.58,4.89 -2.25,9.49 -10.79,16.54 -20.96,16.5 -11.85,-0.04 -21.43,-9.68 -21.39,-21.53 0.03,-9.88 6.73,-18.18 15.81,-20.64 1.83,-0.51 3.75,-0.77 5.72,-0.76 11.86,0.04 21.44,9.68 21.4,21.54 z"
+             id="path148" />
+          <path
+             class="cls-43"
+             d="m 414.32,136.33 c 0,1.53 -0.18,3.02 -0.53,4.43 -1.65,0.46 -3.4,0.7 -5.19,0.69 -10.76,-0.03 -19.45,-8.79 -19.42,-19.54 0,-1.53 0.18,-3.02 0.53,-4.43 1.66,-0.46 3.4,-0.7 5.19,-0.69 10.76,0.03 19.45,8.79 19.42,19.54 z"
+             id="path149" />
+          <path
+             class="cls-18"
+             d="m 427.69,126.87 c -0.04,13.56 -11.78,24.51 -26.22,24.46 -14.44,-0.05 -26.11,-11.07 -26.06,-24.63 0.04,-13.56 11.78,-24.51 26.22,-24.46 14.44,0.05 26.11,11.07 26.06,24.63 z"
+             id="path150"
+             style="fill:url(#D%C3%A9grad%C3%A9_sans_nom_14-2)" />
+          <circle
+             class="cls-22"
+             cx="371.92001"
+             cy="116.62"
+             r="3.28"
+             id="circle150" />
+        </g>
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:25.3333px;line-height:2;font-family:Poppins;-inkscape-font-specification:'Poppins Medium';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke-width:4.53543;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke"
+         x="469.98184"
+         y="744.7417"
+         id="text176"><tspan
+           sodipodi:role="line"
+           id="tspan176"
+           x="469.98184"
+           y="744.7417"
+           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:25.3333px;font-family:Poppins;-inkscape-font-specification:'Poppins Medium';fill:#ffffff">VATES VMS - Cloud-Native Ready</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:85.3333px;line-height:2;font-family:Poppins;-inkscape-font-specification:'Poppins Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke-width:4.53543;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke"
+         x="468.29117"
+         y="690.51855"
+         id="text176-9"><tspan
+           sodipodi:role="line"
+           id="tspan176-4"
+           x="468.29117"
+           y="690.51855"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:85.3333px;font-family:Poppins;-inkscape-font-specification:'Poppins Bold';fill:#ffffff">DEVOPS TOOL</tspan></text>
+    </g>
+  </g>
+</svg>

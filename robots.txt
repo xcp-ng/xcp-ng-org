@@ -1,0 +1,7 @@
+# xcp-ng.org — this is a public site, everyone is welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://xcp-ng.org/sitemap.xml
+Sitemap: https://xcp-ng.org/blog/sitemap.xml
+Sitemap: https://xcp-ng.org/forum/sitemap.xml

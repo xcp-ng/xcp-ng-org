@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The history of XCP-ng: from a 2018 Kickstarter campaign built on Xen and XenServer sources to a Xen Project incubation project hosted by the Linux Foundation. Thanks to every backer and sponsor."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://xcp-ng.org/history.html" />
+    <meta name="theme-color" content="#1a1b38" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="XCP-ng" />
+    <meta property="og:url" content="https://xcp-ng.org/history.html" />
+    <meta property="og:title" content="XCP-ng — Our history" />
+    <meta
+      property="og:description"
+      content="From a 2018 Kickstarter campaign to a Xen Project incubation project hosted by the Linux Foundation."
+    />
+    <meta
+      property="og:image"
+      content="https://cdn.vates.tech/refonte-xcp-ng/assets/og-xcp-ng.png?nocache=1"
+    />
+    <meta property="og:image:width" content="2400" />
+    <meta property="og:image:height" content="1260" />
+    <meta
+      property="og:image:alt"
+      content="XCP-ng rocket badge and logo: your seamless, open source hypervisor"
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@xcpng" />
+    <meta name="twitter:title" content="XCP-ng — Our history" />
+    <meta
+      name="twitter:description"
+      content="From a 2018 Kickstarter campaign to a Xen Project incubation project hosted by the Linux Foundation."
+    />
+    <meta
+      name="twitter:image"
+      content="https://cdn.vates.tech/refonte-xcp-ng/assets/og-xcp-ng.png?nocache=1"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.vates.tech/fonts/poppins_vates/poppins-font.css"
+    />
+    <link rel="stylesheet" href="https://cdn.vates.tech/fonts/icons/icons.css" />
+    <link rel="stylesheet" href="style.css?nocache=11" />
+    <title>XCP-ng — Our history</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="/refonte-xcp-ng/assets/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/refonte-xcp-ng/assets/favicon.svg"
+    />
+    <link rel="shortcut icon" href="/refonte-xcp-ng/assets/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/refonte-xcp-ng/assets/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="XCP-ng" />
+    <link rel="manifest" href="/refonte-xcp-ng/assets/site.webmanifest" />
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a href="./" class="brand" aria-label="XCP-ng home">
+          <img
+            src="assets/logo-xcp-ng.svg"
+            alt="XCP-ng logo, a rocket in a round badge"
+            class="logo"
+          />
+          <strong class="vates-font">XCP-ng</strong>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./#download">Download</a>
+          <a href="./#features">Features</a>
+          <a href="https://docs.xcp-ng.org" target="_blank">Docs</a>
+          <a href="https://xcp-ng.org/blog" target="_blank">News</a>
+          <a href="./#community">Community</a>
+          <a href="history.html" aria-current="page">History</a>
+        </nav>
+        <div class="nav-right">
+          <a
+            class="nav-pro"
+            href="https://vates.tech/en/virtualization-management-stack/xcp-ng/?utm_source=xcp-ng.org&utm_medium=referral&utm_campaign=xcp-ng-website&utm_content=nav_pro_support"
+            target="_blank"
+            rel="noopener"
+            >Pro support</a
+          >
+          <a
+            class="nav-account"
+            href="https://github.com/xcp-ng"
+            target="_blank"
+            aria-label="GitHub"
+          >
+            <i class="icon icon-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <button
+            class="nav-burger"
+            id="burger"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i class="icon icon-burger" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="mmenu" id="mmenu">
+          <a href="./#download">Download</a>
+          <a href="./#features">Features</a>
+          <a href="https://docs.xcp-ng.org" target="_blank">Docs</a>
+          <a href="https://xcp-ng.org/blog" target="_blank">News</a>
+          <a href="./#community">Community</a>
+          <a href="history.html" aria-current="page">History</a>
+          <a href="https://xcp-ng.org/forum" target="_blank">Forum</a>
+          <a
+            href="https://vates.tech/en/virtualization-management-stack/xcp-ng/?utm_source=xcp-ng.org&utm_medium=referral&utm_campaign=xcp-ng-website&utm_content=mobile_nav_pro_support"
+            target="_blank"
+            rel="noopener"
+            >Pro support</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <a id="top"></a>
+
+    <!-- ===================== INTRO ===================== -->
+    <section class="wrap page-hero">
+      <div class="hero-text">
+        <span class="eyebrow">Our history</span>
+        <h1>From a community fork to a <strong>Xen Project</strong>.</h1>
+        <p>
+          <span class="vates-font">XCP-ng</span> was born in 2018 from a simple
+          belief: a turnkey Xen virtualization platform should be fully open
+          source, with every feature, for everyone. Here is how a Kickstarter
+          campaign became a Xen Project incubation project hosted by the Linux
+          Foundation, and the people who made it possible.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== ROOTS ===================== -->
+    <section class="sec" id="roots">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Our roots</span>
+          <h2>Built on the shoulders of Xen and XenServer.</h2>
+          <p>
+            <span class="vates-font">XCP-ng</span> did not start from scratch.
+            It stands on two decades of work by the Xen community and by Citrix,
+            whose open source XenServer made the project possible.
+          </p>
+        </div>
+        <div class="feat-grid reveal">
+          <div class="feat">
+            <span class="era">2003</span>
+            <h3>The Xen hypervisor</h3>
+            <p>
+              Xen, the engine at the core of
+              <span class="vates-font">XCP-ng</span>, is released. Without it,
+              there would be no <span class="vates-font">XCP-ng</span>.
+            </p>
+            <a
+              class="flink"
+              href="https://xcp-ng.org/blog/2018/10/24/happy-15th-birthday-to-xen/"
+              target="_blank"
+              >Happy 15th birthday, Xen!
+            </a>
+          </div>
+          <div class="feat">
+            <span class="era">2009</span>
+            <h3>XCP, the ancestor</h3>
+            <p>
+              The Xen Cloud Platform (XCP) is released, bringing the XAPI
+              toolstack to the Xen community. Nine years later, its name lives
+              on in <span class="vates-font">XCP-ng</span>.
+            </p>
+            <a
+              class="flink"
+              href="https://xcp-ng.org/blog/2018/10/24/happy-15th-birthday-to-xen/"
+              target="_blank"
+              >A look back at the dates that matter
+            </a>
+          </div>
+          <div class="feat">
+            <span class="era">2013</span>
+            <h3>Open source, thanks to Citrix</h3>
+            <p>
+              Citrix brings Xen to the Linux Foundation, where it becomes the
+              Xen Project, then releases XenServer 6.2 as fully open source.
+              That openness is what <span class="vates-font">XCP-ng</span> is
+              built on.
+            </p>
+            <a
+              class="flink"
+              href="https://virtualizationreview.com/articles/2013/07/01/xenserver-now-fully-an-open-source-project.aspx"
+              target="_blank"
+              >XenServer now fully an open source project
+            </a>
+          </div>
+        </div>
+
+        <div class="tab-support upstream-note reveal">
+          <i class="icon icon-handshake" aria-hidden="true"></i>
+          <div>
+            <h3>A fork, not a rivalry</h3>
+            <p>
+              We forked XenServer because we believe in open source software,
+              not to compete with Citrix. Their work on Xen and XenServer is
+              still upstream of much of what we ship, and it goes both ways: our
+              very first exclusive fixes were also
+              <a
+                href="https://xcp-ng.org/blog/2018/08/10/xcp-ng-7-5/"
+                target="_blank"
+                >sent to Citrix</a
+              >, and
+              <a
+                href="https://xcp-ng.org/blog/2020/12/17/centos-and-xcpng-future/"
+                target="_blank"
+                >security updates</a
+              >
+              have long been a shared effort between their team and ours.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TIMELINE ===================== -->
+    <section class="sec" id="timeline">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Timeline</span>
+          <h2>Eight years of open virtualization.</h2>
+          <p>
+            The milestones of the project, as told on our blog at the time.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <section class="tl-year reveal" aria-labelledby="y2017">
+            <h3 class="tl-label" id="y2017">2017</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2017-12">Late 2017</time>
+                <h4>An idea takes shape</h4>
+                <p>
+                  Several features had moved out of XenServer's free edition.
+                  Its sources were still published, so a small team set out to
+                  build a fully open source, feature-complete distribution
+                  from them.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2024/07/25/hosting-the-future-of-xen/"
+                  target="_blank"
+                  >Hosting the future of Xen
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2018">
+            <h3 class="tl-label" id="y2018">2018</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2018-01-22">January 22</time>
+                <h4>XCP-ng on tracks</h4>
+                <p>
+                  The first proof of concept: a XAPI package rebuilt from the
+                  XenServer 7.2 sources, with the license check removed, unlocks
+                  every feature. Meanwhile, Citrix works on a fix for the 7.3
+                  source ISO.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/01/22/xcp-ng-on-tracks/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item key">
+                <time datetime="2018-01-31">January 31</time>
+                <h4>XCP-ng is on Kickstarter</h4>
+                <p>
+                  The campaign funds three phases: a first release, automated
+                  builds and documentation, then going beyond with community
+                  code.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/01/31/xcp-ng-is-on-kickstarter/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2018-02-05">February 5</time>
+                <h4>Funded at 437%</h4>
+                <p>
+                  All the original stretch goals are reached in less than five
+                  days, with 26 days of campaign still to go.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/02/05/xcp-ng-is-now-funded-at-437/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2018-03-05">March 5</time>
+                <h4>A successful campaign</h4>
+                <p>
+                  The Kickstarter ends at more than 650% of its goal: around
+                  €50k with the sponsors who paid by wire transfer.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/03/05/xcp-ng-successful-kickstarter-campaign/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item key">
+                <time datetime="2018-03-31">March 31</time>
+                <h4>First release: XCP-ng 7.4</h4>
+                <p>
+                  Delivered in Q1 as promised, from the XenServer 7.4 sources:
+                  install from scratch or upgrade an existing XenServer, with
+                  every feature available. Nine community mirrors host the ISO.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/03/31/first-xcp-ng-release/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2018-04-07">April 7</time>
+                <h4>A home for the community</h4>
+                <p>
+                  The project's popularity calls for its own website, with a
+                  forum to ease discussions and exchange ideas.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/04/07/a-new-home-for-xcp-ng-community/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2018-08-10">August 10</time>
+                <h4>XCP-ng 7.5</h4>
+                <p>
+                  The first release with fixes of its own, all pushed to Citrix
+                  as well. In the words of the release post: "Sharing works in
+                  both ways!"
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/08/10/xcp-ng-7-5/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2018-10-24">October 24</time>
+                <h4>Xen turns 15</h4>
+                <p>
+                  Celebrating with Xen developers at the Open Source Summit,
+                  <span class="vates-font">XCP-ng</span> commits to contribute
+                  to the Xen Project itself.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2018/10/24/happy-15th-birthday-to-xen/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2019">
+            <h3 class="tl-label" id="y2019">2019</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2019-07-25">July 25</time>
+                <h4>XCP-ng 8.0</h4>
+                <p>
+                  A major release on Linux kernel 4.19, with UEFI and ZFS
+                  support, after a month of testing on the release candidate.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2019/07/25/xcp-ng-8-0/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2020">
+            <h3 class="tl-label" id="y2020">2020</h3>
+            <ol class="tl-items">
+              <li class="tl-item key">
+                <time datetime="2020-01-28">January 28</time>
+                <h4>Joining the Xen Project</h4>
+                <p>
+                  <span class="vates-font">XCP-ng</span> becomes a Xen Project
+                  incubation project, hosted by the Linux Foundation, to
+                  guarantee open governance. The forum already counts more than
+                  3,000 users.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2020/01/28/xcp-ng-join-the-linux-foundation/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2020-04-17">April 17</time>
+                <h4>100,000 unique downloads</h4>
+                <p>
+                  A symbolic milestone, and a sign of how many people the
+                  project has convinced in two years.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2020/04/17/100-000-downloads-for-xcp-ng/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2020-11-18">November 18</time>
+                <h4>XCP-ng 8.2, the first LTS</h4>
+                <p>
+                  The first Long Term Support release, and a clear support cycle
+                  for every version that follows.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2020/11/18/xcp-ng-8-2-lts/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2022">
+            <h3 class="tl-label" id="y2022">2022</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2022-02-28">February 28</time>
+                <h4>XCP-ng 8.2.1</h4>
+                <p>
+                  Refreshed installation media for 8.2 LTS, with better hardware
+                  support and guest UEFI Secure Boot.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2022/02/28/xcp-ng-8-2-1-update/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2024">
+            <h3 class="tl-label" id="y2024">2024</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2024-07-25">July 25</time>
+                <h4>Investing in Xen itself</h4>
+                <p>
+                  From users to stakeholders: leading the RISC-V port, work on
+                  AMD SEV and new Rust guest tools, plus project management and
+                  hardware for the Xen Project.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2024/07/25/hosting-the-future-of-xen/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item key">
+                <time datetime="2024-10-07">October 7</time>
+                <h4>XCP-ng 8.3</h4>
+                <p>
+                  The final release of the 8.x series, after more than 11,000
+                  downloads of pre-release ISOs by the community.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2024/10/07/xcp-ng-8-3/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2025">
+            <h3 class="tl-label" id="y2025">2025</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2025-06-16">June 16</time>
+                <h4>XCP-ng 8.3 becomes LTS</h4>
+                <p>
+                  Slower, safer updates for production, refreshed ISOs, and
+                  XOSTOR hyperconverged storage officially supported.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2025/06/16/xcp-ng-8-3-is-now-lts/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2025-09-16">September 16</time>
+                <h4>Goodbye, 8.2 LTS</h4>
+                <p>
+                  After five years as a solid foundation for many
+                  infrastructures, the first LTS reaches its end of life.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2025/09/16/xcp-ng-8-2-lts-reached-its-end-of-life/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2025-11-13">November 13</time>
+                <h4>XCP-ng on Arm</h4>
+                <p>
+                  A working demonstration on an Ampere platform, introducing the
+                  foundations of <span class="vates-font">XCP-ng</span> 9,
+                  partially built on AlmaLinux.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2025/11/13/xcp-ng-on-arm-with-ampere/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+
+          <section class="tl-year reveal" aria-labelledby="y2026">
+            <h3 class="tl-label" id="y2026">2026</h3>
+            <ol class="tl-items">
+              <li class="tl-item">
+                <time datetime="2026-02-19">February</time>
+                <h4>Ten years at FOSDEM</h4>
+                <p>
+                  Back for a 10th consecutive year, with the first
+                  <span class="vates-font">XCP-ng</span> 9 prototype built on
+                  AlmaLinux 10 on the booth.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2026/02/19/fosdem-2026-follow-up/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2026-05-05">May 5</time>
+                <h4>QCOW2 is generally available</h4>
+                <p>
+                  After an 18-month journey, virtual disks go beyond the 2 TiB
+                  VHD ceiling, up to 16 TiB, on 8.3 LTS.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2026/05/05/qcow2-is-now-ga-in-xcp-ng/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item">
+                <time datetime="2026-09-03">September 3</time>
+                <h4>Xen on RISC-V, on real hardware</h4>
+                <p>
+                  Xen boots a guest domain on physical RISC-V silicon, not just
+                  in the emulator.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2026/09/03/xen-on-risc-v-just-ran-on-real-hardware/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+              <li class="tl-item key">
+                <time datetime="2026-12-18">December 18</time>
+                <h4><span class="vates-font">XCP-ng</span> 9.0 Alpha</h4>
+                <p>
+                  The first <span class="vates-font">XCP-ng</span> built on a
+                  platform of its own: AlmaLinux 10, Xen 4.21 and Linux 6.12.
+                  Open for testing, while 8.3 LTS stays the release for
+                  production.
+                </p>
+                <a
+                  class="src"
+                  href="https://xcp-ng.org/blog/2026/12/18/xcp-ng-9-0-alpha/"
+                  target="_blank"
+                  >Read the post
+                  <i class="icon icon-external" aria-hidden="true"></i
+                ></a>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BACKERS ===================== -->
+    <section class="sec" id="backers">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Thank you</span>
+          <h2>It all started with our backers.</h2>
+          <p>
+            In 2018, individual backers and the companies below funded the
+            first <span class="vates-font">XCP-ng</span> release. To each of
+            them, and to every individual backer: thank you.
+          </p>
+        </div>
+        <div class="kick-stats reveal">
+          <span class="stat">
+            <i class="icon icon-fusee" aria-hidden="true"></i>
+            <span class="stat-label"><strong>650%+</strong> of the goal</span>
+          </span>
+          <span class="stat">
+            <i class="icon icon-star" aria-hidden="true"></i>
+            <span class="stat-label">stretch goals in <strong>5 days</strong></span>
+          </span>
+          <span class="stat">
+            <i class="icon icon-euro" aria-hidden="true"></i>
+            <span class="stat-label">around <strong>€50k</strong> raised</span>
+          </span>
+        </div>
+        <div class="backers-logos backers-logos-all reveal">
+          <a href="https://www.axians.de/" target="_blank"><img src="assets/sponsors/axians.png" alt="Axians" width="178" height="32" loading="lazy" /></a>
+          <a href="https://www.one-in.com.pe/" target="_blank"><img src="assets/sponsors/one-in-com.png" alt="One In Com" width="164" height="93" loading="lazy" /></a>
+          <a href="https://www.hostnet.de/start.html" target="_blank"><img src="assets/sponsors/hostnet.png" alt="Hostnet" width="200" height="38" loading="lazy" /></a>
+          <a href="https://www.oxeva.fr/" target="_blank"><img src="assets/sponsors/oxeva.png" alt="Oxeva" width="184" height="41" loading="lazy" /></a>
+          <a href="https://www.kraemer.de/" target="_blank"><img src="assets/sponsors/kraemer.png" alt="Kraemer" width="200" height="52" loading="lazy" /></a>
+          <a href="https://www.exonet.nl/" target="_blank"><img src="assets/sponsors/exonet.png" alt="Exonet" width="192" height="37" loading="lazy" /></a>
+          <a href="https://www.krankikom.de/?lang=en" target="_blank"><img src="assets/sponsors/krankikom.png" alt="Krankikom" width="200" height="51" loading="lazy" /></a>
+          <a href="https://www.locaweb.com.br/" target="_blank"><img src="assets/sponsors/locaweb.png" alt="Locaweb" width="200" height="45" loading="lazy" /></a>
+          <a href="https://poldinet.de/unternehmen.php" target="_blank"><img src="assets/sponsors/poldinet.png" alt="Poldinet" width="200" height="118" loading="lazy" /></a>
+          <a href="https://alza.is/" target="_blank"><img src="assets/sponsors/alza.png" alt="Alza" width="180" height="47" loading="lazy" /></a>
+          <a href="https://dd-wrt.com/" target="_blank"><img src="assets/sponsors/dd-wrt.png" alt="DD-WRT" width="195" height="116" loading="lazy" /></a>
+          <a href="https://www.idh.ch/" target="_blank"><img src="assets/sponsors/idh.png" alt="IDH" width="193" height="112" loading="lazy" /></a>
+          <a href="https://www.interconnect.co.il/" target="_blank"><img src="assets/sponsors/interconnect.png" alt="Interconnect" width="200" height="200" loading="lazy" /></a>
+          <a href="http://www.lawangsewu.com/" target="_blank"><img src="assets/sponsors/lawangsewu.png" alt="Lawangsewu" width="162" height="142" loading="lazy" /></a>
+          <a href="http://megaspace.de/" target="_blank"><img src="assets/sponsors/megaspace.png" alt="Megaspace" width="195" height="59" loading="lazy" /></a>
+          <a href="https://microdata.systems/" target="_blank"><img src="assets/sponsors/microdata-systems.png" alt="Microdata Systems" width="197" height="30" loading="lazy" /></a>
+          <a href="https://www.nerd911.dk/" target="_blank"><img src="assets/sponsors/nerd911.png" alt="Nerd911" width="200" height="48" loading="lazy" /></a>
+          <a href="https://www.occentus.net/" target="_blank"><img src="assets/sponsors/occentus.png" alt="Occentus" width="200" height="41" loading="lazy" /></a>
+          <a href="http://openit.hr/" target="_blank"><img src="assets/sponsors/openit.png" alt="Open IT" width="192" height="144" loading="lazy" /></a>
+          <a href="https://www.pipeten.com/" target="_blank"><img src="assets/sponsors/pipeten.png" alt="Pipeten" width="194" height="102" loading="lazy" /></a>
+          <a href="http://qballtech.net/" target="_blank"><img src="assets/sponsors/qballtech.png" alt="QballTech" width="200" height="105" loading="lazy" /></a>
+          <a href="https://www.revocloud.com/" target="_blank"><img src="assets/sponsors/revocloud.png" alt="RevoCloud" width="200" height="99" loading="lazy" /></a>
+          <a href="https://www.shapeblue.com/" target="_blank"><img src="assets/sponsors/shapeblue.png" alt="ShapeBlue" width="200" height="200" loading="lazy" /></a>
+          <a href="https://www.strict.co.jp/" target="_blank"><img src="assets/sponsors/strict.png" alt="Strict" width="200" height="202" loading="lazy" /></a>
+          <a href="https://www.swisscenter.com/" target="_blank"><img src="assets/sponsors/swisscenter.png" alt="SwissCenter" width="186" height="64" loading="lazy" /></a>
+        </div>
+        <div class="page-cta reveal">
+          <a class="btn btn-primary" href="./#download">
+            <i class="icon icon-download" aria-hidden="true"></i>
+            Download XCP-ng 8.3 LTS
+          </a>
+          <a class="btn btn-ghost" href="https://xcp-ng.org/forum" target="_blank"
+            >Join the community</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a href="./" class="brand" aria-label="XCP-ng home">
+              <span class="logo" aria-hidden="true">
+                <img
+                  src="assets/logo-xcp-ng.svg"
+                  alt="XCP-ng logo, a rocket in a round badge"
+                  class="logo"
+                />
+              </span>
+              <strong class="vates-font">XCP-ng</strong>
+            </a>
+            <p>
+              Your seamless hypervisor. Free and open source virtualization,
+              based on Xen.
+            </p>
+            <div class="foot-logos">
+              <a href="https://xenproject.org/" target="_blank"
+                ><img
+                  src="assets/logo-xen-project.png"
+                  alt="Xen Project"
+                  width="400"
+                  height="166"
+                  loading="lazy"
+              /></a>
+              <a href="https://www.linuxfoundation.org/" target="_blank"
+                ><img
+                  src="assets/logo-linux-foundation.png"
+                  alt="Linux Foundation Projects"
+                  width="500"
+                  height="28"
+                  loading="lazy"
+              /></a>
+            </div>
+          </div>
+          <div class="fcol">
+            <h4>Project</h4>
+            <ul>
+              <li><a href="./#install-download">Download</a></li>
+              <li>
+                <a
+                  href="https://docs.xcp-ng.org/releases/release-8-3"
+                  target="_blank"
+                  >Release notes</a
+                >
+              </li>
+              <li>
+                <a href="https://docs.xcp-ng.org" target="_blank"
+                  >Documentation</a
+                >
+              </li>
+              <li><a href="./#install-security">Security</a></li>
+              <li><a href="./#install-old">Old releases</a></li>
+              <li><a href="history.html">History &amp; backers</a></li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Community</h4>
+            <ul>
+              <li>
+                <a href="https://xcp-ng.org/forum" target="_blank">Forum</a>
+              </li>
+              <li>
+                <a href="https://discord.gg/Hr98F6wRvx" target="_blank"
+                  >Discord</a
+                >
+              </li>
+              <li>
+                <a href="https://github.com/xcp-ng" target="_blank">GitHub</a>
+              </li>
+              <li>
+                <a href="https://xcp-ng.org/blog" target="_blank">News</a>
+              </li>
+              <li>
+                <a href="https://twitter.com/xcpng" target="_blank"
+                  >X / Twitter</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.redbubble.com/shop/ap/35309732"
+                  target="_blank"
+                  >Goodies</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Ecosystem</h4>
+            <ul>
+              <li>
+                <a href="https://xenproject.org/" target="_blank"
+                  >Xen Project</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://xen-orchestra.org?utm_source=xcp-ng.org&utm_medium=referral&utm_campaign=xcp-ng-website&utm_content=footer_col"
+                  target="_blank"
+                  ><span class="vates-font">Xen Orchestra</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://vates.tech/en/virtualization-management-stack/xcp-ng/?utm_source=xcp-ng.org&utm_medium=referral&utm_campaign=xcp-ng-website&utm_content=footer_col"
+                  target="_blank"
+                  >Pro support</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <div class="cp">
+            <p>
+              <span class="vates-font">XCP-ng</span> is a Xen Project incubation
+              project hosted by the Linux Foundation.
+            </p>
+            <p>
+              Copyright © The Linux Foundation®. All rights reserved. The Linux
+              Foundation has registered trademarks and uses trademarks. For a
+              list of trademarks of The Linux Foundation, please see our
+              <a
+                href="https://www.linuxfoundation.org/trademark-usage"
+                target="_blank"
+                >Trademark Usage</a
+              >
+              page. Linux is a registered trademark of Linus Torvalds.
+            </p>
+            <p>
+              <a href="https://www.linuxfoundation.org/privacy" target="_blank"
+                >Privacy Policy</a
+              >
+              -
+              <a href="https://www.linuxfoundation.org/terms" target="_blank"
+                >Terms of Use</a
+              >
+              -
+              <a href="#legal-notice" data-modal-open="legal-notice"
+                >Legal Notice</a
+              >
+            </p>
+          </div>
+          <div class="foot-bottom-actions">
+            <a
+              class="vates-badge"
+              href="https://vates.tech/en/virtualization-management-stack/?utm_source=xcp-ng.org&utm_medium=referral&utm_campaign=xcp-ng-website&utm_content=footer_bottom"
+              target="_blank"
+            >
+              Part of the
+              <i class="icon icon-planet-2 planet" aria-hidden="true"></i>
+              VATES stack
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <canvas id="bitfield" aria-hidden="true"></canvas>
+
+    <!-- ===================== LEGAL NOTICE MODAL ===================== -->
+    <div
+      class="modal"
+      id="legal-notice"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="legal-notice-title"
+    >
+      <a
+        href="#"
+        class="modal-backdrop"
+        data-modal-close="legal-notice"
+        tabindex="-1"
+        aria-hidden="true"
+      ></a>
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h2 id="legal-notice-title">Legal Notice</h2>
+          <a
+            href="#"
+            class="modal-close"
+            data-modal-close="legal-notice"
+            aria-label="Close"
+          >
+            <i class="icon icon-menu-close" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="modal-body">
+          <p>
+            This website, accessible at
+            <a href="https://xcp-ng.org" target="_blank">https://xcp-ng.org</a>,
+            is published by VATES, a société par actions simplifiée (simplified
+            joint-stock company) registered in France.
+          </p>
+          <p>
+            By accessing or using this website, visitors agree to comply with
+            the conditions described in this legal notice. XCP-ng is a Xen
+            Project incubation project hosted by the Linux Foundation; the
+            XCP-ng, Xen Project and Linux Foundation names and logos belong to
+            their respective owners.
+          </p>
+          <p>
+            Certain elements (such as illustrations, fonts or icons) come from
+            open resources or resources under free licence and remain the
+            property of their respective authors, used here in accordance with
+            their licence terms.
+          </p>
+          <h3>Publisher information</h3>
+          <table class="legal-table">
+            <tbody>
+              <tr>
+                <th scope="row">Corporate name</th>
+                <td>Vates SAS</td>
+              </tr>
+              <tr>
+                <th scope="row">SIREN</th>
+                <td>752 155 259</td>
+              </tr>
+              <tr>
+                <th scope="row">Registration</th>
+                <td>R.C.S. Grenoble, 19 June 2012</td>
+              </tr>
+              <tr>
+                <th scope="row">Registered office</th>
+                <td>10, esplanade Andry Farcy, 38000 Grenoble, France</td>
+              </tr>
+              <tr>
+                <th scope="row">General contact</th>
+                <td>contact[@]vates.tech</td>
+              </tr>
+              <tr>
+                <th scope="row">Data protection (GDPR)</th>
+                <td>data[@]vates.tech</td>
+              </tr>
+              <tr>
+                <th scope="row">Security issues</th>
+                <td>security[@]xcp-ng.org</td>
+              </tr>
+              <tr>
+                <th scope="row">VAT number</th>
+                <td>FR 88 752155259</td>
+              </tr>
+              <tr>
+                <th scope="row">President / Published by</th>
+                <td>Olivier Lambert</td>
+              </tr>
+              <tr>
+                <th scope="row">Hosting provider</th>
+                <td>Vates SAS</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- - Rgpd & Tracking-->
+    <script src="https://cdn.vates.tech/rgpd/xcp-ng-org.js"></script>
+    <!-- App scripts -->
+    <script src="scripts.js?nocache=4"></script>
+  </body>
+</html>

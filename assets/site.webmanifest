@@ -1,0 +1,52 @@
+{
+  "id": "/",
+  "name": "XCP-ng — Open source virtualization platform",
+  "short_name": "XCP-ng",
+  "description": "XCP-ng is a free and open source, turnkey virtualization platform based on the Xen hypervisor.",
+  "start_url": "/?utm_source=homescreen",
+  "scope": "/",
+  "lang": "en",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1a1b38",
+  "background_color": "#1a1b38",
+  "categories": [
+    "business",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/refonte-xcp-ng/assets/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/refonte-xcp-ng/assets/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/refonte-xcp-ng/assets/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Download XCP-ng",
+      "url": "/#download"
+    },
+    {
+      "name": "Documentation",
+      "url": "https://docs.xcp-ng.org"
+    },
+    {
+      "name": "Forum",
+      "url": "https://xcp-ng.org/forum"
+    }
+  ]
+}

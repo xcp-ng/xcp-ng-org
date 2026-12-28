@@ -1,0 +1,34 @@
+# XCP-ng
+
+> XCP-ng is a free and open source, turnkey virtualization platform based on the Xen hypervisor. It started in 2018 as a community fork of XenServer (Citrix Hypervisor) and is a Xen Project incubation project hosted by the Linux Foundation. Every feature is included in the ISO, with no licence fees. The current release is XCP-ng 8.3 LTS. XCP-ng 9.0 is in alpha (December 2026), for testing only.
+
+## Download & install
+- [Download XCP-ng 8.3 LTS (full ISO)](https://mirrors.xcp-ng.org/isos/8.3/xcp-ng-8.3.0-20260806.iso): 648 MiB, SHA256 1d06e2d88a0fbf9a38384aa46637fd5d1ad568ba0df7ab3ed95fb047655f22e6
+- [Net install ISO](https://mirrors.xcp-ng.org/isos/8.3/xcp-ng-8.3.0-20260806-netinstall.iso): 167 MiB, SHA256 5d18569405ccfedfffff78152745122a7415bbe69a49d98b73edfd721a50f2d4
+- [Installation guide](https://docs.xcp-ng.org/installation/install-xcp-ng)
+- [Release notes 8.3](https://docs.xcp-ng.org/releases/release-8-3)
+- [XCP-ng 9.0 Alpha](https://docs.xcp-ng.org/releases/release-9-0/): preview on AlmaLinux 10, Xen 4.21 and Linux 6.12, not supported in production ([announcement](https://xcp-ng.org/blog/2026/12/18/xcp-ng-9-0-alpha/))
+- [Upgrade from XenServer](https://docs.xcp-ng.org/installation/upgrade/#-upgrade-from-xenserver): in-place upgrade from the ISO, settings, storage and VMs are kept
+- [Migrate from VMware](https://xcp-ng.org/blog/2022/10/19/migrate-from-vmware-to-xcp-ng): stream VMs from ESXi with Xen Orchestra
+- [Security & ISO verification](https://docs.xcp-ng.org/project/mirrors/#check-an-iso-image): ISOs, repositories and packages are signed with the GPG key https://xcp-ng.org/RPM-GPG-KEY-xcpng; report vulnerabilities to security@xcp-ng.org
+- [Previous releases](https://mirrors.xcp-ng.org/isos)
+- [Mirror network, live](https://mirrors.xcp-ng.org/live/): world map of downloads across the XCP-ng mirrors, in real time
+
+## Documentation
+- [Full documentation](https://docs.xcp-ng.org): installation, storage, networking, compute & GPU, XOSTOR, troubleshooting
+- [Management options](https://docs.xcp-ng.org/management): Xen Orchestra web UI, XO Lite (built into every 8.3 host), xe CLI, XAPI, Terraform & Packer providers
+- [Source code (GitHub)](https://github.com/xcp-ng)
+
+## Community
+- [Forum](https://xcp-ng.org/forum): 108,000+ posts, 13,000+ contributors
+- [Discord](https://discord.gg/Hr98F6wRvx)
+- [News / blog](https://xcp-ng.org/blog): monthly updates and security updates for 8.3 LTS, Xen on RISC-V and more
+- [X / Twitter](https://twitter.com/xcpng)
+
+## Governance
+- [Xen Project](https://xenproject.org/): XCP-ng is a Xen Project incubation project hosted by the Linux Foundation
+- [History & Kickstarter backers](https://xcp-ng.org/history.html): from the 2018 fork of XenServer (built on Citrix's open source XenServer sources) and its Kickstarter campaign to a Xen Project incubation project at the Linux Foundation (2020)
+
+## Optional
+- [Xen Orchestra](https://xen-orchestra.org): the open source web interface to manage, back up and automate XCP-ng
+- [Professional support](https://vates.tech/en/virtualization-management-stack/xcp-ng/): optional commercial support from Vates, the main contributor to XCP-ng
