@@ -6,7 +6,7 @@ Guidance for AI coding agents (Claude Code, Codex, Cursor, etc.) working on this
 
 Source of the home page of https://xcp-ng.org/: a single-page hub for XCP-ng, the open source virtualization platform (a Xen Project incubation project hosted by the Linux Foundation). Plain HTML + vanilla CSS + vanilla JS: no build step, no package manager, no tests, no linter. It links out to the other parts of the project rather than duplicating them: docs (docs.xcp-ng.org), blog (xcp-ng.org/blog, Ghost), forum (xcp-ng.org/forum, NodeBB), mirrors (mirrors.xcp-ng.org).
 
-Status: in progress, previewed at https://cdn.vates.tech/refonte-xcp-ng/ (folder `refonte-xcp-ng/` of the Vates `cdn` repository) until the XCP-ng team validates it. It is meant to replace the current home page in https://github.com/xcp-ng/xcp-ng-org, where it will sit next to the Docusaurus sources of docs.xcp-ng.org (`docs/`, `src/`, `docusaurus.config.js`…). Do not touch the Docusaurus part when working on the home page, and vice versa.
+This repository holds two independent sites: this home page, at the repository root, and the Docusaurus sources of docs.xcp-ng.org (`docs/`, `src/`, `static/`, `docusaurus.config.js`, `sidebars.js`, `package.json`…), described in the "Documentation" section of `README.md`. This file covers the home page. Do not touch the Docusaurus part when working on the home page, and vice versa. Exception: `assets/img/` belongs to the documentation (its pages link to those images, also as `https://xcp-ng.org/assets/img/...`); the home page uses the other folders of `assets/`.
 
 ## Running locally
 
